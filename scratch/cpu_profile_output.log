@@ -1,0 +1,73 @@
+products=10
+         320532 function calls (318587 primitive calls) in 12.728 seconds
+
+   Ordered by: cumulative time
+   List reduced from 1993 to 25 due to restriction <25>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000   12.729   12.729 C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\runners.py:8(run)
+        3    0.000    0.000   12.724    4.241 C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py:605(run_until_complete)
+        3    0.000    0.000   12.724    4.241 C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\windows_events.py:312(run_forever)
+        3    0.001    0.000   12.724    4.241 C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py:582(run_forever)
+      452    0.008    0.000   12.723    0.028 C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py:1806(_run_once)
+      452    0.001    0.000   10.038    0.022 C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\windows_events.py:432(select)
+      453    0.004    0.000   10.037    0.022 C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\windows_events.py:770(_poll)
+      520   10.030    0.019   10.030    0.019 {built-in method _overlapped.GetQueuedCompletionStatus}
+      709    0.002    0.000    2.675    0.004 C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\events.py:78(_run)
+      709    0.003    0.000    2.672    0.004 {method 'run' of '_contextvars.Context' objects}
+      537    0.002    0.000    2.174    0.004 C:\Users\jayde\OneDrive\Desktop\Map-scraper-agent-22c1891723eb397091ae85a7f623958aadbb8af8\utils\http_client.py:122(fetch)
+      150    0.001    0.000    1.501    0.010 C:\Users\jayde\OneDrive\Desktop\Map-scraper-agent-22c1891723eb397091ae85a7f623958aadbb8af8\scratch\profile_cpu.py:31(run)
+      149    0.000    0.000    1.405    0.009 C:\Users\jayde\OneDrive\Desktop\Map-scraper-agent-22c1891723eb397091ae85a7f623958aadbb8af8\agents\universal_agent.py:58(scrape)
+   185/68    0.004    0.000    1.296    0.019 <frozen importlib._bootstrap>:1022(_find_and_load)
+   185/68    0.002    0.000    1.290    0.019 <frozen importlib._bootstrap>:987(_find_and_load_unlocked)
+       14    0.000    0.000    1.199    0.086 C:\Users\jayde\OneDrive\Desktop\Map-scraper-agent-22c1891723eb397091ae85a7f623958aadbb8af8\utils\http_client.py:47(get_client)
+    115/6    0.002    0.000    1.149    0.191 <frozen importlib._bootstrap>:664(_load_unlocked)
+    114/6    0.001    0.000    1.148    0.191 <frozen importlib._bootstrap_external>:877(exec_module)
+    126/6    0.000    0.000    1.142    0.190 <frozen importlib._bootstrap>:233(_call_with_frames_removed)
+    247/6    0.618    0.003    1.140    0.190 {built-in method builtins.exec}
+      410    0.004    0.000    1.139    0.003 C:\Users\jayde\OneDrive\Desktop\Map-scraper-agent-22c1891723eb397091ae85a7f623958aadbb8af8\agents\universal_agent.py:247(extraction_worker)
+      403    0.001    0.000    1.133    0.003 C:\Users\jayde\OneDrive\Desktop\Map-scraper-agent-22c1891723eb397091ae85a7f623958aadbb8af8\agents\universal_agent.py:118(process_link)
+        1    0.000    0.000    1.130    1.130 C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_client.py:1353(__init__)
+        1    0.000    0.000    1.124    1.124 C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_client.py:1432(_init_transport)
+        1    0.000    0.000    1.124    1.124 C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_transports\default.py:280(__init__)
+
+
+
+
+=== BY TOTAL (SELF) TIME — the actual CPU hot spots, not just call-tree depth ===
+         320532 function calls (318587 primitive calls) in 12.728 seconds
+
+   Ordered by: internal time
+   List reduced from 1993 to 20 due to restriction <20>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      520   10.030    0.019   10.030    0.019 {built-in method _overlapped.GetQueuedCompletionStatus}
+    247/6    0.618    0.003    1.140    0.190 {built-in method builtins.exec}
+      163    0.363    0.002    0.363    0.002 {method 'search' of 're.Pattern' objects}
+      210    0.227    0.001    0.251    0.001 C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\hpack\huffman_table.py:78(decode_huffman)
+      856    0.170    0.000    0.170    0.000 {built-in method nt.stat}
+      114    0.112    0.001    0.112    0.001 {method 'read' of '_io.BufferedReader' objects}
+       13    0.094    0.007    0.094    0.007 {method 'findall' of 're.Pattern' objects}
+     2855    0.072    0.000    0.091    0.000 <frozen importlib._bootstrap_external>:96(_path_join)
+       73    0.069    0.001    0.069    0.001 {method 'process' of 'brotli.Decompressor' objects}
+        4    0.055    0.014    0.055    0.014 {built-in method _winapi.CreateProcess}
+      114    0.054    0.000    0.054    0.000 {built-in method io.open_code}
+       28    0.051    0.002    0.107    0.004 C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_models.py:641(text)
+     4046    0.041    0.000    0.041    0.000 {method 'join' of 'str' objects}
+        2    0.030    0.015    0.030    0.015 {built-in method _ssl.enum_certificates}
+     1188    0.029    0.000    0.030    0.000 {built-in method __new__ of type object at 0x00007FFA52A6A920}
+      691    0.027    0.000    0.030    0.000 C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py:764(_call_soon)
+       35    0.026    0.001    0.026    0.001 {method 'acquire' of '_thread.lock' objects}
+      406    0.024    0.000    0.025    0.000 C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\hpack\hpack.py:81(decode_integer)
+   104274    0.024    0.000    0.024    0.000 {method 'append' of 'bytearray' objects}
+      114    0.023    0.000    0.023    0.000 {built-in method marshal.loads}
+
+
+
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000002957D84D360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed

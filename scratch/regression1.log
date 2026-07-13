@@ -1,0 +1,76 @@
+14:36:50 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/capacitors/ac-mfd-capacitor.html "HTTP/1.1 200 OK"
+14:36:55 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/capacitors/ac-mfd-capacitor.html?p=2 "HTTP/1.1 200 OK"
+14:36:56 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-2-25-mfd-440v-ac-fan-capacitor-b32415g5225j213.html "HTTP/1.1 200 OK"
+14:36:57 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-2-5-mfd-440v-ac-fan-capacitor-b32415g5255j213.html "HTTP/1.1 200 OK"
+14:36:59 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-1-mfd-440v-ac-fan-capacitor-b32415g5105j213.html "HTTP/1.1 200 OK"
+14:37:00 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-5-mfd-450v-ac-motor-run-capacitor-b32328e6505j-18.html "HTTP/1.1 200 OK"
+14:37:01 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-3-15-mfd-440v-ac-fan-capacitor-b32415g5315j213.html "HTTP/1.1 200 OK"
+14:37:02 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/b32415g5155j213-tdk-epcos-1-5-mfd-440-volt-ac-mfd-capacitor.html "HTTP/1.1 200 OK"
+14:37:03 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-4-mfd-440v-ac-fan-capacitor-b32415g5405j213.html "HTTP/1.1 200 OK"
+14:37:03 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-8-mfd-450v-ac-motor-run-capacitor-b32320e6805j-10.html "HTTP/1.1 200 OK"
+14:37:07 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-10-mfd-440v-ac-motor-run-capacitor-b32327s5106j-10.html "HTTP/1.1 200 OK"
+14:37:08 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-4-mfd-250v-ac-lighting-capacitor-b32327d1405j-19.html "HTTP/1.1 200 OK"
+14:37:09 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-12-5-mfd-440v-ac-motor-run-capacitor-b32327s5126j518.html "HTTP/1.1 200 OK"
+14:37:11 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-15-mfd-440v-ac-motor-run-capacitor-b32327s5156j-10.html "HTTP/1.1 200 OK"
+14:37:12 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-12-5-mfd-450v-ac-motor-run-capacitor-b32328e6126j518.html "HTTP/1.1 200 OK"
+[pool pre-warmed in 3391.6 ms — simulating a long-running server that already paid this cost at startup]
+
+===== BENCHMARK: REGRESSION-CHECK =====
+url=https://www.eleczo.com/capacitors/ac-mfd-capacitor.html limit=10
+products_returned=10
+wall_clock_ms=28857.5  (28.86s)
+  browser_navigations_avoided = 13
+  detail_phase_ms = 28857.4
+  discovered_count = 13
+  discovery_ms = 20603.3
+  discovery_strategy:platform_html = 1
+  extracted_count = 10
+  http_attempts = 15
+  http_discovery_used = 1
+  http_fetch_ms = 113010.1
+  http_rich_success = 13
+  http_successes = 15
+  parse_ms = 76171.9
+  queued_count = 13
+  request_total_ms = 28857.5
+  seed_fetch_ms = 4664.1
+  time_to_first_result_ms = 20121.3
+data_quality: specs=10/10 images=10/10 price=10/10 docs=0/10
+  sample: 'TDK EPCOS B32415G5225J213, 2.25 MFD, AC Capacitor for Fan' price='₹22.66' specs=10 imgs=4
+  sample: 'TDK EPCOS B32415G5255J213, 2.5 MFD, AC Capacitor for Fan' price='₹31.15' specs=10 imgs=4
+  sample: 'TDK EPCOS B32328E6505J18, 5 MFD, AC Capacitor for Motor Run' price='₹35.18' specs=9 imgs=1
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000001557EE05360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000001557EE05360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000001557EE05360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000001557EE05360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000001557EE05360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed

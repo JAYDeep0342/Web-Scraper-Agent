@@ -1,0 +1,66 @@
+INFO:     Started server process [7440]
+INFO:     Waiting for application startup.
+2026-07-13 13:02:43 | INFO    | scraper-api | [STARTUP] Parse process pool warmed
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:56449 - "GET /health HTTP/1.1" 200 OK
+2026-07-13 13:02:47 | INFO    | scrape-api | [SCRAPE] Request received for: https://www.allbirds.com/collections/mens-shoes (limit=10)
+2026-07-13 13:02:48 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/collections/mens-shoes "HTTP/1.1 301 Moved Permanently"
+2026-07-13 13:02:48 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/collections/mens "HTTP/1.1 200 OK"
+2026-07-13 13:02:49 | INFO    | b2b-agent | [UNIVERSAL-HTTP] platform=shopify found 62 links on seed page (no browser opened)
+2026-07-13 13:02:49 | INFO    | b2b-agent | [UNIVERSAL] Discovered 13 candidate links (limit=10, http_first=True). Draining extraction queue...
+2026-07-13 13:02:50 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-runner-nz-slip-on-mushroom "HTTP/1.1 200 OK"
+2026-07-13 13:02:50 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-tree-runner-nz-ochre "HTTP/1.1 200 OK"
+2026-07-13 13:02:50 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-tree-runner-nz-natural-white "HTTP/1.1 200 OK"
+2026-07-13 13:02:50 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-cruiser-medium-grey "HTTP/1.1 200 OK"
+2026-07-13 13:02:50 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-dasher-nz-natural-black-blizzard "HTTP/1.1 200 OK"
+2026-07-13 13:02:50 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/womens-cruiser-canvas-port "HTTP/1.1 200 OK"
+2026-07-13 13:02:50 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-tree-runner-nz-medium-grey "HTTP/1.1 200 OK"
+2026-07-13 13:02:50 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/womens-tree-runner-nz-medium-grey "HTTP/1.1 200 OK"
+2026-07-13 13:02:50 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/womens-varsity-cruiser-mushroom "HTTP/1.1 404 Not Found"
+2026-07-13 13:02:50 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-varsity-mushroom "HTTP/1.1 200 OK"
+2026-07-13 13:02:50 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-tree-runner-nz-blizzard-verdant-green "HTTP/1.1 200 OK"
+2026-07-13 13:02:52 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-runner-nz-slip-on-mushroom
+2026-07-13 13:02:52 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-tree-runner-nz-mushroom "HTTP/1.1 200 OK"
+2026-07-13 13:02:52 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-dasher-nz-natural-black-blizzard
+2026-07-13 13:02:52 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/womens-cruiser-canvas-port
+2026-07-13 13:02:53 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-tree-runner-nz-natural-white
+2026-07-13 13:02:53 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-cruiser-medium-grey
+2026-07-13 13:02:54 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/womens-tree-runner-nz-medium-grey
+2026-07-13 13:02:54 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-tree-runner-nz-ochre
+2026-07-13 13:02:54 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-dasher-nz-relay-natural-black-blizzard "HTTP/1.1 200 OK"
+2026-07-13 13:02:55 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-tree-runner-nz-medium-grey
+2026-07-13 13:02:55 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-varsity-mushroom
+2026-07-13 13:02:56 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-tree-runner-nz-blizzard-verdant-green
+2026-07-13 13:02:56 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-dasher-nz-relay-natural-black-blizzard
+2026-07-13 13:02:56 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-tree-runner-nz-mushroom
+2026-07-13 13:02:56 | INFO    | scrape-api | [SCRAPE] Done in 8.89s for https://www.allbirds.com/collections/mens-shoes (10 items, platform=b2b, site_type=generic_listing)
+2026-07-13 13:02:56 | INFO    | metrics | [METRICS] https://www.allbirds.com/collections/mens-shoes {'request_total_ms': 8890.8, 'seed_fetch_ms': 799.2, 'discovery_ms': 2096.9, 'http_fetch_ms': 11585.3, 'parse_ms': 37276.6, 'time_to_first_result_ms': 4169.6, 'detail_phase_ms': 8888.9, 'http_attempts': 14, 'http_successes': 13, 'http_discovery_used': 1, 'queued_count': 13, 'discovered_count': 13, 'http_failures': 1, 'browser_fallback_skipped_definitive': 1, 'browser_navigations_avoided': 12, 'http_core_success': 12, 'extracted_count': 10, 'valid_count': 10, 'images_found': 40, 'pdfs_found': 0}
+INFO:     127.0.0.1:56451 - "POST /scrape HTTP/1.1" 200 OK
+2026-07-13 13:03:23 | INFO    | scrape-api | [SCRAPE] Request received for: https://www.eleczo.com/capacitors/ac-mfd-capacitor.html (limit=10)
+2026-07-13 13:04:15 | WARNING | b2b-agent | [B2B-GOTO] Error navigating to https://www.eleczo.com/capacitors/ac-mfd-capacitor.html: Page.goto: Timeout 30000ms exceeded.
+Call log:
+navigating to "https://www.eleczo.com/capacitors/ac-mfd-capacitor.html", waiting until "domcontentloaded"
+
+2026-07-13 13:05:51 | ERROR   | scrape-api | [SCRAPE] Error scraping https://www.eleczo.com/capacitors/ac-mfd-capacitor.html: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+Traceback (most recent call last):
+  File "C:\Users\jayde\OneDrive\Desktop\Map-scraper-agent-22c1891723eb397091ae85a7f623958aadbb8af8\api\routers\scrape.py", line 114, in scrape
+    platform, site_type, raw_data = await classify_and_dispatch(manager, req.url, req.limit)
+  File "C:\Users\jayde\OneDrive\Desktop\Map-scraper-agent-22c1891723eb397091ae85a7f623958aadbb8af8\api\routers\scrape.py", line 46, in classify_and_dispatch
+    data = await agent.scrape(url, limit=limit)
+  File "C:\Users\jayde\OneDrive\Desktop\Map-scraper-agent-22c1891723eb397091ae85a7f623958aadbb8af8\agents\universal_agent.py", line 269, in scrape
+    await self._browser_discovery(page, url, discovery_budget, seen, queue, stop_event)
+  File "C:\Users\jayde\OneDrive\Desktop\Map-scraper-agent-22c1891723eb397091ae85a7f623958aadbb8af8\agents\universal_agent.py", line 310, in _browser_discovery
+    is_product_page = await page.evaluate("""
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8164, in evaluate
+    await self._impl_obj.evaluate(
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 435, in evaluate
+    return await self._main_frame.evaluate(expression, arg)
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 278, in evaluate
+    await self._channel.send(
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 59, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 514, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+INFO:     127.0.0.1:64709 - "POST /scrape HTTP/1.1" 500 Internal Server Error

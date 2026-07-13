@@ -1,0 +1,93 @@
+12:16:25 | INFO    | site-detector | [SITE-DETECTOR] Detected platform: magento
+12:16:33 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-10-mfd-440v-ac-motor-run-capacitor-b32327s5106j-10.html "HTTP/1.1 200 OK"
+12:16:34 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/b32415g5155j213-tdk-epcos-1-5-mfd-440-volt-ac-mfd-capacitor.html "HTTP/1.1 200 OK"
+12:16:34 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-2-5-mfd-440v-ac-fan-capacitor-b32415g5255j213.html "HTTP/1.1 200 OK"
+12:16:34 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-5-mfd-450v-ac-motor-run-capacitor-b32328e6505j-18.html "HTTP/1.1 200 OK"
+12:16:34 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-2-25-mfd-440v-ac-fan-capacitor-b32415g5225j213.html "HTTP/1.1 200 OK"
+12:16:34 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-4-mfd-440v-ac-fan-capacitor-b32415g5405j213.html "HTTP/1.1 200 OK"
+12:16:34 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-8-mfd-450v-ac-motor-run-capacitor-b32320e6805j-10.html "HTTP/1.1 200 OK"
+12:16:34 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-1-mfd-440v-ac-fan-capacitor-b32415g5105j213.html "HTTP/1.1 200 OK"
+12:16:34 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-4-mfd-250v-ac-lighting-capacitor-b32327d1405j-19.html "HTTP/1.1 200 OK"
+12:16:34 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-3-15-mfd-440v-ac-fan-capacitor-b32415g5315j213.html "HTTP/1.1 200 OK"
+
+===== BENCHMARK: BASELINE-2 =====
+url=https://www.eleczo.com/capacitors/ac-mfd-capacitor.html limit=10
+products_returned=10
+wall_clock_ms=46935.9  (46.94s)
+  browser_navigations = 1
+  browser_navigations_avoided = 10
+  contexts_created = 1
+  detail_phase_ms = 32203.7
+  discovered_count = 10
+  discovery_ms = 32202.6
+  extracted_count = 10
+  http_attempts = 10
+  http_fetch_ms = 72871.7
+  http_rich_success = 10
+  http_successes = 10
+  pages_created = 1
+  queued_count = 10
+  request_total_ms = 50504.9
+  time_to_first_result_ms = 27621.9
+data_quality: specs=10/10 images=10/10 price=10/10 docs=0/10
+Traceback (most recent call last):
+  File "C:\Users\jayde\OneDrive\Desktop\Map-scraper-agent-22c1891723eb397091ae85a7f623958aadbb8af8\scratch\bench_universal.py", line 59, in <module>
+    asyncio.run(run(url, limit, label))
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 641, in run_until_complete
+    return future.result()
+  File "C:\Users\jayde\OneDrive\Desktop\Map-scraper-agent-22c1891723eb397091ae85a7f623958aadbb8af8\scratch\bench_universal.py", line 51, in run
+    print(f"  sample: {r.get('product_name')!r} price={r.get('price_with_tax') or r.get('base_price')!r} specs={len(r.get('specifications') or {})} imgs={len(r.get('images') or [])}")
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\u20b9' in position 81: character maps to <undefined>
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x00000169349B13F0>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x00000169349B13F0>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x00000169349B13F0>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x00000169349B13F0>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x00000169349B13F0>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x00000169349B13F0>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x00000169349B13F0>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed

@@ -1,0 +1,33 @@
+17:53:34 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/shop-by-category/modular-switches-and-sockets.html "HTTP/2 202 Accepted"
+[pool pre-warmed in 4266.0 ms — simulating a long-running server that already paid this cost at startup]
+Traceback (most recent call last):
+  File "C:\Users\jayde\OneDrive\Desktop\Map-scraper-agent-22c1891723eb397091ae85a7f623958aadbb8af8\scratch\bench_universal.py", line 69, in <module>
+    asyncio.run(run(url, limit, label, warm_pool=warm))
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\runners.py", line 44, in run
+    return loop.run_until_complete(main)
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 641, in run_until_complete
+    return future.result()
+  File "C:\Users\jayde\OneDrive\Desktop\Map-scraper-agent-22c1891723eb397091ae85a7f623958aadbb8af8\scratch\bench_universal.py", line 44, in run
+    results = await agent.scrape(url, limit=limit)
+  File "C:\Users\jayde\OneDrive\Desktop\Map-scraper-agent-22c1891723eb397091ae85a7f623958aadbb8af8\agents\universal_agent.py", line 342, in scrape
+    await self._browser_discovery(page, url, discovery_budget, seen, queue, stop_event)
+  File "C:\Users\jayde\OneDrive\Desktop\Map-scraper-agent-22c1891723eb397091ae85a7f623958aadbb8af8\agents\universal_agent.py", line 385, in _browser_discovery
+    is_product_page = await page.evaluate("""
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\async_api\_generated.py", line 8164, in evaluate
+    await self._impl_obj.evaluate(
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_page.py", line 435, in evaluate
+    return await self._main_frame.evaluate(expression, arg)
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_frame.py", line 278, in evaluate
+    await self._channel.send(
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 59, in send
+    return await self._connection.wrap_api_call(
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\playwright\_impl\_connection.py", line 514, in wrap_api_call
+    raise rewrite_error(error, f"{parsed_st['apiName']}: {error}") from None
+playwright._impl._errors.Error: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000002309CD45360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed

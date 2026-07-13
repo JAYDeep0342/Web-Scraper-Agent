@@ -1,0 +1,39 @@
+INFO:     Started server process [34992]
+INFO:     Waiting for application startup.
+2026-07-13 17:26:34 | INFO    | scraper-api | [STARTUP] Parse process pool warmed
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:54896 - "GET /health HTTP/1.1" 200 OK
+2026-07-13 17:26:47 | INFO    | universal-api | [SCRAPE] Request received for: https://www.flipkart.com/search?q=running+shoes+men (limit=10)
+2026-07-13 17:26:48 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/search?q=running+shoes+men "HTTP/2 200 OK"
+2026-07-13 17:26:49 | INFO    | b2b-agent | [UNIVERSAL-HTTP] platform=static_html strategy=jsonld_itemlist found 40 links on seed page (no browser opened)
+2026-07-13 17:26:49 | INFO    | b2b-agent | [UNIVERSAL] Discovered 13 candidate links (limit=10, http_first=True). Draining extraction queue...
+2026-07-13 17:26:50 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/rydus-performance-impulse-f-black-8-sneakers-men/p/itm48f8d1d623b25?pid=SHOHNWMA8B6HZACM "HTTP/2 200 OK"
+2026-07-13 17:26:50 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/campus-north-plus-walking-shoes-men/p/itm8a44e2d6993b2?pid=SHOFY4DPZSC4UJPR "HTTP/2 200 OK"
+2026-07-13 17:26:50 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/tednix-sneakers-men/p/itm4338325f2bb77?pid=SHOHNJT7GRZUKHYG "HTTP/2 200 OK"
+2026-07-13 17:26:50 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/campus-mike-n-running-shoes-men/p/itm27c989f1e20c6?pid=SHOG4G3XXYVUCYPJ "HTTP/2 200 OK"
+2026-07-13 17:26:50 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/campus-hurricane-sneakers-men/p/itme55da032c2427?pid=SHOG6BNZC8R3RHAG "HTTP/2 200 OK"
+2026-07-13 17:26:50 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/reebok-stride-runner-sneakers-men/p/itm91e652d560056?pid=SHOHDSHHXZFWZ399 "HTTP/2 200 OK"
+2026-07-13 17:26:50 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/jqr-east-plus-running-shoes-men/p/itmcd9bd3048eed5?pid=SHOGHZGWSB5PSJRD "HTTP/2 200 OK"
+2026-07-13 17:26:50 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/abros-pro-athleisure-cultured-round-toe-shape-hyperfuse-technology-walking-shoes-men/p/itm6ac1dd649450e?pid=SHOGZ8FUWHQVUJTJ "HTTP/2 200 OK"
+2026-07-13 17:26:50 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/atozfootwear-casual-men-shoes-gym-running-comfortable-sports-shoe-sneakers/p/itmeac3267bb9f18?pid=SHOHNZ5UZ2YEEFZC "HTTP/2 200 OK"
+2026-07-13 17:26:50 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/action-athleo-n-611-lightweight-comfortable-trendy-breathable-sports-lace-up-running-shoes-men/p/itmfca6cbe40d08b?pid=SHOGW5WVZ7YHCVTS "HTTP/2 200 OK"
+2026-07-13 17:26:51 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.flipkart.com/rydus-performance-impulse-f-black-8-sneakers-men/p/itm48f8d1d623b25?pid=SHOHNWMA8B6HZACM
+2026-07-13 17:26:51 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.flipkart.com/atozfootwear-casual-men-shoes-gym-running-comfortable-sports-shoe-sneakers/p/itmeac3267bb9f18?pid=SHOHNZ5UZ2YEEFZC
+2026-07-13 17:26:52 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.flipkart.com/tednix-sneakers-men/p/itm4338325f2bb77?pid=SHOHNJT7GRZUKHYG
+2026-07-13 17:26:52 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.flipkart.com/campus-mike-n-running-shoes-men/p/itm27c989f1e20c6?pid=SHOG4G3XXYVUCYPJ
+2026-07-13 17:26:52 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.flipkart.com/campus-hurricane-sneakers-men/p/itme55da032c2427?pid=SHOG6BNZC8R3RHAG
+2026-07-13 17:26:52 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.flipkart.com/jqr-east-plus-running-shoes-men/p/itmcd9bd3048eed5?pid=SHOGHZGWSB5PSJRD
+2026-07-13 17:26:52 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/clymb-satas-wht-sky-walking-outdoor-gym-traning-outdoors-men/p/itma664087cb381b?pid=SHOH3FG4Z9EQWKNQ "HTTP/2 200 OK"
+2026-07-13 17:26:53 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.flipkart.com/abros-pro-athleisure-cultured-round-toe-shape-hyperfuse-technology-walking-shoes-men/p/itm6ac1dd649450e?pid=SHOGZ8FUWHQVUJTJ
+2026-07-13 17:26:53 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.flipkart.com/reebok-stride-runner-sneakers-men/p/itm91e652d560056?pid=SHOHDSHHXZFWZ399
+2026-07-13 17:26:53 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.flipkart.com/action-athleo-n-611-lightweight-comfortable-trendy-breathable-sports-lace-up-running-shoes-men/p/itmfca6cbe40d08b?pid=SHOGW5WVZ7YHCVTS
+2026-07-13 17:26:53 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.flipkart.com/campus-north-plus-walking-shoes-men/p/itm8a44e2d6993b2?pid=SHOFY4DPZSC4UJPR
+2026-07-13 17:26:53 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/campus-mike-n-running-shoes-men/p/itm8f7228d1e224c?pid=SHOG2EYZZRUHDTKY "HTTP/2 200 OK"
+2026-07-13 17:26:53 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/aeonik-premium-sports-soft-cushioned-insole-comfortable-running-shoes-men/p/itme93b9eb59cf2b?pid=SHOHGHSBWZAQRZSC "HTTP/2 200 OK"
+2026-07-13 17:26:54 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.flipkart.com/clymb-satas-wht-sky-walking-outdoor-gym-traning-outdoors-men/p/itma664087cb381b?pid=SHOH3FG4Z9EQWKNQ
+2026-07-13 17:26:54 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.flipkart.com/aeonik-premium-sports-soft-cushioned-insole-comfortable-running-shoes-men/p/itme93b9eb59cf2b?pid=SHOHGHSBWZAQRZSC
+2026-07-13 17:26:54 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.flipkart.com/campus-mike-n-running-shoes-men/p/itm8f7228d1e224c?pid=SHOG2EYZZRUHDTKY
+2026-07-13 17:26:54 | INFO    | universal-api | [SCRAPE] Done in 7.34s for https://www.flipkart.com/search?q=running+shoes+men (10 items, platform=b2b, site_type=generic_listing)
+2026-07-13 17:26:54 | INFO    | metrics | [METRICS] https://www.flipkart.com/search?q=running+shoes+men {'request_total_ms': 7337.4, 'seed_fetch_ms': 1068.8, 'discovery_ms': 2307.5, 'http_fetch_ms': 16521.8, 'parse_ms': 19109.4, 'time_to_first_result_ms': 3918.8, 'time_to_last_result_ms': 5951.0, 'detail_phase_ms': 7336.2, 'browser_concurrency_limit': 3, 'http_attempts': 14, 'http_successes': 14, 'http_discovery_used': 1, 'discovery_strategy:jsonld_itemlist': 1, 'queued_count': 13, 'discovered_count': 13, 'browser_navigations_avoided': 13, 'http_core_success': 13, 'extracted_count': 10, 'valid_count': 10, 'images_found': 50, 'pdfs_found': 0, 'products_per_sec': 1.36, 'success_rate_pct': 76.9, 'system': {'cpu_percent': 90.2, 'cpu_count': 4, 'ram_available_mb': 1516.5, 'ram_percent_used': 90.7}}
+INFO:     127.0.0.1:54923 - "POST /scrape/universal HTTP/1.1" 200 OK

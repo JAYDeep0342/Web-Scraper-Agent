@@ -1,0 +1,77 @@
+INFO:     Started server process [39704]
+INFO:     Waiting for application startup.
+2026-07-13 12:52:20 | INFO    | scraper-api | [STARTUP] Parse process pool warmed
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:58754 - "GET /health HTTP/1.1" 200 OK
+2026-07-13 12:52:41 | INFO    | scrape-api | [SCRAPE] Request received for: https://www.eleczo.com/capacitors/ac-mfd-capacitor.html (limit=10)
+2026-07-13 12:52:43 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/capacitors/ac-mfd-capacitor.html "HTTP/1.1 200 OK"
+2026-07-13 12:52:45 | INFO    | b2b-agent | [UNIVERSAL-HTTP] platform=magento found 10 links on seed page (no browser opened)
+2026-07-13 12:52:47 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/capacitors/ac-mfd-capacitor.html?p=2 "HTTP/1.1 200 OK"
+2026-07-13 12:52:48 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-1-mfd-440v-ac-fan-capacitor-b32415g5105j213.html "HTTP/1.1 200 OK"
+2026-07-13 12:52:48 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-4-mfd-440v-ac-fan-capacitor-b32415g5405j213.html "HTTP/1.1 200 OK"
+2026-07-13 12:52:49 | INFO    | b2b-agent | [UNIVERSAL] Discovered 13 candidate links (limit=10, http_first=True). Draining extraction queue...
+2026-07-13 12:52:49 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-2-25-mfd-440v-ac-fan-capacitor-b32415g5225j213.html "HTTP/1.1 200 OK"
+2026-07-13 12:52:50 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-4-mfd-250v-ac-lighting-capacitor-b32327d1405j-19.html "HTTP/1.1 200 OK"
+2026-07-13 12:52:51 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.eleczo.com/tdk-epcos-1-mfd-440v-ac-fan-capacitor-b32415g5105j213.html
+2026-07-13 12:52:51 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.eleczo.com/tdk-epcos-4-mfd-440v-ac-fan-capacitor-b32415g5405j213.html
+2026-07-13 12:52:51 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-2-5-mfd-440v-ac-fan-capacitor-b32415g5255j213.html "HTTP/1.1 200 OK"
+2026-07-13 12:52:52 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.eleczo.com/tdk-epcos-2-25-mfd-440v-ac-fan-capacitor-b32415g5225j213.html
+2026-07-13 12:52:52 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/b32415g5155j213-tdk-epcos-1-5-mfd-440-volt-ac-mfd-capacitor.html "HTTP/1.1 200 OK"
+2026-07-13 12:52:52 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-10-mfd-440v-ac-motor-run-capacitor-b32327s5106j-10.html "HTTP/1.1 200 OK"
+2026-07-13 12:52:53 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.eleczo.com/tdk-epcos-4-mfd-250v-ac-lighting-capacitor-b32327d1405j-19.html
+2026-07-13 12:52:53 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-8-mfd-450v-ac-motor-run-capacitor-b32320e6805j-10.html "HTTP/1.1 200 OK"
+2026-07-13 12:52:53 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-3-15-mfd-440v-ac-fan-capacitor-b32415g5315j213.html "HTTP/1.1 200 OK"
+2026-07-13 12:52:54 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.eleczo.com/b32415g5155j213-tdk-epcos-1-5-mfd-440-volt-ac-mfd-capacitor.html
+2026-07-13 12:52:55 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.eleczo.com/tdk-epcos-10-mfd-440v-ac-motor-run-capacitor-b32327s5106j-10.html
+2026-07-13 12:52:55 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.eleczo.com/tdk-epcos-2-5-mfd-440v-ac-fan-capacitor-b32415g5255j213.html
+2026-07-13 12:52:55 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-15-mfd-440v-ac-motor-run-capacitor-b32327s5156j-10.html "HTTP/1.1 200 OK"
+2026-07-13 12:52:55 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.eleczo.com/tdk-epcos-8-mfd-450v-ac-motor-run-capacitor-b32320e6805j-10.html
+2026-07-13 12:52:56 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.eleczo.com/tdk-epcos-3-15-mfd-440v-ac-fan-capacitor-b32415g5315j213.html
+2026-07-13 12:52:56 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-12-5-mfd-450v-ac-motor-run-capacitor-b32328e6126j518.html "HTTP/1.1 200 OK"
+2026-07-13 12:52:57 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-12-5-mfd-440v-ac-motor-run-capacitor-b32327s5126j518.html "HTTP/1.1 200 OK"
+2026-07-13 12:52:57 | INFO    | httpx | HTTP Request: GET https://www.eleczo.com/tdk-epcos-5-mfd-450v-ac-motor-run-capacitor-b32328e6505j-18.html "HTTP/1.1 200 OK"
+2026-07-13 12:52:59 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.eleczo.com/tdk-epcos-12-5-mfd-450v-ac-motor-run-capacitor-b32328e6126j518.html
+2026-07-13 12:52:59 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.eleczo.com/tdk-epcos-15-mfd-440v-ac-motor-run-capacitor-b32327s5156j-10.html
+2026-07-13 12:52:59 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.eleczo.com/tdk-epcos-12-5-mfd-440v-ac-motor-run-capacitor-b32327s5126j518.html
+2026-07-13 12:52:59 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.eleczo.com/tdk-epcos-5-mfd-450v-ac-motor-run-capacitor-b32328e6505j-18.html
+2026-07-13 12:52:59 | INFO    | scrape-api | [SCRAPE] Done in 18.13s for https://www.eleczo.com/capacitors/ac-mfd-capacitor.html (10 items, platform=b2b, site_type=b2b)
+2026-07-13 12:52:59 | INFO    | metrics | [METRICS] https://www.eleczo.com/capacitors/ac-mfd-capacitor.html {'request_total_ms': 18131.6, 'seed_fetch_ms': 3390.5, 'discovery_ms': 7656.5, 'http_fetch_ms': 97741.3, 'parse_ms': 13239.1, 'time_to_first_result_ms': 9779.8, 'detail_phase_ms': 18130.4, 'http_attempts': 15, 'http_successes': 15, 'http_discovery_used': 1, 'queued_count': 13, 'discovered_count': 13, 'browser_navigations_avoided': 13, 'http_rich_success': 13, 'extracted_count': 10, 'valid_count': 10, 'images_found': 31, 'pdfs_found': 0}
+INFO:     127.0.0.1:58775 - "POST /scrape HTTP/1.1" 200 OK
+2026-07-13 12:55:41 | INFO    | scrape-api | [SCRAPE] Request received for: https://www.allbirds.com/collections/mens-shoes (limit=10)
+2026-07-13 12:55:41 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/collections/mens-shoes "HTTP/1.1 301 Moved Permanently"
+2026-07-13 12:55:41 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/collections/mens "HTTP/1.1 200 OK"
+2026-07-13 12:55:43 | INFO    | b2b-agent | [UNIVERSAL-HTTP] platform=shopify found 65 links on seed page (no browser opened)
+2026-07-13 12:55:43 | INFO    | b2b-agent | [UNIVERSAL] Discovered 13 candidate links (limit=10, http_first=True). Draining extraction queue...
+2026-07-13 12:55:44 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-runner-nz-slip-on-mushroom "HTTP/1.1 200 OK"
+2026-07-13 12:55:44 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-cruiser-medium-grey "HTTP/1.1 200 OK"
+2026-07-13 12:55:44 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-tree-runner-nz-medium-grey "HTTP/1.1 200 OK"
+2026-07-13 12:55:44 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/womens-varsity-cruiser-mushroom "HTTP/1.1 404 Not Found"
+2026-07-13 12:55:44 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/womens-cruiser-canvas-port "HTTP/1.1 200 OK"
+2026-07-13 12:55:44 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-varsity-mushroom "HTTP/1.1 200 OK"
+2026-07-13 12:55:44 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/pages/menu-image-list/nav-tiles-sale-spend-and-save "HTTP/1.1 404 Not Found"
+2026-07-13 12:55:44 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.allbirds.com/products/womens-varsity-cruiser-mushroom (reason=http_404)
+2026-07-13 12:55:48 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/womens-tree-runner-nz-medium-grey "HTTP/1.1 200 OK"
+2026-07-13 12:55:48 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.allbirds.com/pages/menu-image-list/nav-tiles-sale-spend-and-save (reason=http_404)
+2026-07-13 12:55:49 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-runner-nz-slip-on-mushroom
+2026-07-13 12:55:49 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-cruiser-medium-grey
+2026-07-13 12:55:49 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/womens-cruiser-canvas-port
+2026-07-13 12:55:49 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-tree-runner-nz-medium-grey
+2026-07-13 12:55:49 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/collections/sale-mens "HTTP/1.1 200 OK"
+2026-07-13 12:55:49 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/collections/sale-womens "HTTP/1.1 200 OK"
+2026-07-13 12:55:51 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-dasher-nz-natural-black-blizzard "HTTP/1.1 200 OK"
+2026-07-13 12:55:51 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-tree-runner-nz-natural-white "HTTP/1.1 200 OK"
+2026-07-13 12:55:51 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-tree-runner-nz-ochre "HTTP/1.1 200 OK"
+2026-07-13 12:55:52 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-varsity-mushroom
+2026-07-13 12:55:54 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.allbirds.com/collections/sale-mens (reason=insufficient_core_fields)
+2026-07-13 12:55:55 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/womens-tree-runner-nz-medium-grey
+2026-07-13 12:55:55 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-dasher-nz-natural-black-blizzard
+2026-07-13 12:55:57 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.allbirds.com/collections/sale-womens (reason=insufficient_core_fields)
+2026-07-13 12:55:59 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-tree-runner-nz-natural-white
+2026-07-13 12:56:00 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-tree-runner-nz-ochre
+2026-07-13 12:56:34 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://www.allbirds.com/collections/sale-mens score=1 signals=['many_distinct_prices:24', 'pagination_controls']
+2026-07-13 12:56:34 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://www.allbirds.com/pages/menu-image-list/nav-tiles-sale-spend-and-save score=-4 signals=['pagination_controls', 'soft_404_page']
+2026-07-13 12:56:34 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://www.allbirds.com/collections/sale-womens score=1 signals=['many_distinct_prices:35', 'pagination_controls']
+2026-07-13 12:56:37 | INFO    | scrape-api | [SCRAPE] Done in 56.18s for https://www.allbirds.com/collections/mens-shoes (10 items, platform=b2b, site_type=generic_listing)
+2026-07-13 12:56:37 | INFO    | metrics | [METRICS] https://www.allbirds.com/collections/mens-shoes {'request_total_ms': 56184.3, 'seed_fetch_ms': 693.3, 'discovery_ms': 2406.5, 'http_fetch_ms': 44309.6, 'parse_ms': 55849.5, 'time_to_first_result_ms': 7717.3, 'browser_launch_ms': 9536.6, 'detail_phase_ms': 53281.7, 'http_attempts': 14, 'http_successes': 12, 'http_discovery_used': 1, 'queued_count': 13, 'discovered_count': 13, 'http_failures': 2, 'browser_fallbacks': 4, 'browser_fallback_reason:http_404': 2, 'browser_navigations_avoided': 9, 'http_core_success': 9, 'browser_launches': 1, 'contexts_created': 1, 'browser_fallback_reason:insufficient_core_fields': 2, 'pages_created': 4, 'browser_navigations': 4, 'invalid_page_count': 3, 'category_pages_rejected': 3, 'extracted_count': 10, 'valid_count': 10, 'images_found': 65, 'pdfs_found': 0}
+INFO:     127.0.0.1:65155 - "POST /scrape HTTP/1.1" 200 OK

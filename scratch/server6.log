@@ -1,0 +1,202 @@
+INFO:     Started server process [42688]
+INFO:     Waiting for application startup.
+2026-07-13 14:44:09 | INFO    | scraper-api | [STARTUP] Parse process pool warmed
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:58196 - "GET /health HTTP/1.1" 200 OK
+2026-07-13 14:44:30 | INFO    | universal-api | [SCRAPE] Request received for: https://havells.com/switches/modular-range.html (limit=10)
+2026-07-13 14:44:31 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range.html "HTTP/1.1 200 OK"
+2026-07-13 14:44:32 | INFO    | b2b-agent | [UNIVERSAL-HTTP] platform=magento strategy=platform_html found 16 links on seed page (no browser opened)
+2026-07-13 14:44:32 | INFO    | b2b-agent | [UNIVERSAL] Discovered 13 candidate links (limit=10, http_first=True). Draining extraction queue...
+2026-07-13 14:44:33 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-3-m-foot-light-white-atalcw003.html "HTTP/1.1 200 OK"
+2026-07-13 14:44:33 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-usb-charging-gan-socket-65-w-2c1a-white-acpkgcw002.html "HTTP/1.1 200 OK"
+2026-07-13 14:44:34 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-2-m-dimmer-1000-w-white-atadexw102.html "HTTP/1.1 200 OK"
+2026-07-13 14:44:34 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-usb-charging-socket-35-w-1c1a-white-acpkgcw001.html "HTTP/1.1 200 OK"
+2026-07-13 14:44:34 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-3-m-foot-light-grey-ataplcg003.html "HTTP/1.1 200 OK"
+2026-07-13 14:44:34 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-2-m-fan-regulator-8-step-black-atarfhb008.html "HTTP/1.1 200 OK"
+2026-07-13 14:44:34 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-2-m-dimmer-1000-w-grey-atadexg102.html "HTTP/1.1 200 OK"
+2026-07-13 14:44:34 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-2-m-fan-regulator-8-step-grey-atarfhg008.html "HTTP/1.1 200 OK"
+2026-07-13 14:44:34 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-2-m-dimmer-1000-w-black-atadexb102.html "HTTP/1.1 200 OK"
+2026-07-13 14:44:34 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-3-m-foot-light-black-ataplcb003.html "HTTP/1.1 200 OK"
+2026-07-13 14:44:35 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://havells.com/switches/modular-range/apogee-3-m-foot-light-white-atalcw003.html
+2026-07-13 14:44:35 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://havells.com/switches/modular-range/apogee-usb-charging-gan-socket-65-w-2c1a-white-acpkgcw002.html
+2026-07-13 14:44:35 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://havells.com/switches/modular-range/apogee-3-m-foot-light-grey-ataplcg003.html
+2026-07-13 14:44:35 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://havells.com/switches/modular-range/apogee-usb-charging-socket-35-w-1c1a-white-acpkgcw001.html
+2026-07-13 14:44:36 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://havells.com/switches/modular-range/apogee-2-m-fan-regulator-8-step-black-atarfhb008.html
+2026-07-13 14:44:36 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://havells.com/switches/modular-range/apogee-2-m-dimmer-1000-w-grey-atadexg102.html
+2026-07-13 14:44:36 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://havells.com/switches/modular-range/apogee-2-m-fan-regulator-8-step-grey-atarfhg008.html
+2026-07-13 14:44:36 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://havells.com/switches/modular-range/apogee-2-m-dimmer-1000-w-white-atadexw102.html
+2026-07-13 14:44:36 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-2-m-fan-regulator-8-step-white-atarfhw008.html "HTTP/1.1 200 OK"
+2026-07-13 14:44:36 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-6-a16-a-3-pin-shutter-socket-black-atakswb163.html "HTTP/1.1 200 OK"
+2026-07-13 14:44:37 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-6-a16-a-3-pin-shutter-socket-white-ataksww163.html "HTTP/1.1 200 OK"
+2026-07-13 14:44:37 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://havells.com/switches/modular-range/apogee-2-m-dimmer-1000-w-black-atadexb102.html
+2026-07-13 14:44:37 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://havells.com/switches/modular-range/apogee-3-m-foot-light-black-ataplcb003.html
+2026-07-13 14:44:37 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://havells.com/switches/modular-range/apogee-2-m-fan-regulator-8-step-white-atarfhw008.html
+2026-07-13 14:44:37 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://havells.com/switches/modular-range/apogee-6-a16-a-3-pin-shutter-socket-black-atakswb163.html
+2026-07-13 14:44:37 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://havells.com/switches/modular-range/apogee-6-a16-a-3-pin-shutter-socket-white-ataksww163.html
+2026-07-13 14:44:37 | INFO    | universal-api | [SCRAPE] Done in 7.28s for https://havells.com/switches/modular-range.html (10 items, platform=b2b, site_type=b2b)
+2026-07-13 14:44:37 | INFO    | metrics | [METRICS] https://havells.com/switches/modular-range.html {'request_total_ms': 7278.2, 'seed_fetch_ms': 620.9, 'discovery_ms': 1511.3, 'http_fetch_ms': 25382.5, 'parse_ms': 21447.1, 'time_to_first_result_ms': 4532.0, 'detail_phase_ms': 7276.6, 'http_attempts': 14, 'http_successes': 14, 'http_discovery_used': 1, 'discovery_strategy:platform_html': 1, 'queued_count': 13, 'discovered_count': 13, 'browser_navigations_avoided': 13, 'http_rich_success': 13, 'extracted_count': 10, 'valid_count': 10, 'images_found': 10, 'pdfs_found': 10}
+INFO:     127.0.0.1:54738 - "POST /scrape/universal HTTP/1.1" 200 OK
+2026-07-13 14:46:50 | INFO    | universal-api | [SCRAPE] Request received for: https://smartshop.lk-ea.com/shop-by-category/modular-switches-and-sockets.html (limit=10)
+2026-07-13 14:46:50 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/shop-by-category/modular-switches-and-sockets.html "HTTP/1.1 200 OK"
+2026-07-13 14:46:54 | INFO    | b2b-agent | [UNIVERSAL-HTTP] platform=magento strategy=platform_html found 30 links on seed page (no browser opened)
+2026-07-13 14:46:54 | INFO    | b2b-agent | [UNIVERSAL] Discovered 13 candidate links (limit=10, http_first=True). Draining extraction queue...
+2026-07-13 14:46:54 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/engem-switch-1-way-6a-1m-white.html "HTTP/1.1 200 OK"
+2026-07-13 14:46:54 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/entice-switch-10a-1-way-1m-cha-grey.html "HTTP/1.1 200 OK"
+2026-07-13 14:46:54 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/engem-3-pin-socket-6a-with-isi-white.html "HTTP/1.1 202 Accepted"
+2026-07-13 14:46:54 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/entice-3-pin-socket-6a-with-isi-cha-grey.html "HTTP/1.1 202 Accepted"
+2026-07-13 14:46:54 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/engem-switch-1-way-6a-1m-stone-grey-cb93101ss06.html "HTTP/1.1 200 OK"
+2026-07-13 14:46:55 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://smartshop.lk-ea.com/engem-3-pin-socket-6a-with-isi-white.html (reason=insufficient_core_fields)
+2026-07-13 14:46:55 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://smartshop.lk-ea.com/entice-3-pin-socket-6a-with-isi-cha-grey.html (reason=insufficient_core_fields)
+2026-07-13 14:46:57 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/engem-3-pin-socket-6a-with-isi-stone-grey-cb93602cs06.html "HTTP/1.1 202 Accepted"
+2026-07-13 14:46:57 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/entice-switch-10-a-1-way-1m-white.html "HTTP/1.1 202 Accepted"
+2026-07-13 14:46:57 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://smartshop.lk-ea.com/engem-switch-1-way-6a-1m-white.html
+2026-07-13 14:46:57 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/engem-blank-off-unit-1m-white.html "HTTP/1.1 202 Accepted"
+2026-07-13 14:46:57 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/engem-socket-6a-16a-combined-with-isi-2m-white.html "HTTP/1.1 202 Accepted"
+2026-07-13 14:46:57 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/entice-switch-10a-2-way-1m-cha-grey.html "HTTP/1.1 202 Accepted"
+2026-07-13 14:46:57 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://smartshop.lk-ea.com/entice-switch-10-a-1-way-1m-white.html (reason=insufficient_core_fields)
+2026-07-13 14:46:57 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://smartshop.lk-ea.com/engem-3-pin-socket-6a-with-isi-stone-grey-cb93602cs06.html (reason=insufficient_core_fields)
+2026-07-13 14:46:57 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://smartshop.lk-ea.com/engem-blank-off-unit-1m-white.html (reason=insufficient_core_fields)
+2026-07-13 14:46:57 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://smartshop.lk-ea.com/engem-socket-6a-16a-combined-with-isi-2m-white.html (reason=insufficient_core_fields)
+2026-07-13 14:46:57 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://smartshop.lk-ea.com/entice-switch-10a-2-way-1m-cha-grey.html (reason=insufficient_core_fields)
+2026-07-13 14:46:58 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/entice-1-2-module-grid-frame.html "HTTP/1.1 202 Accepted"
+2026-07-13 14:46:58 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://smartshop.lk-ea.com/entice-1-2-module-grid-frame.html (reason=insufficient_core_fields)
+2026-07-13 14:47:00 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://smartshop.lk-ea.com/entice-switch-10a-1-way-1m-cha-grey.html
+2026-07-13 14:47:00 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://smartshop.lk-ea.com/engem-switch-1-way-6a-1m-stone-grey-cb93101ss06.html
+2026-07-13 14:47:00 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/engem-fan-regulator-5-step-2m-white.html "HTTP/1.1 202 Accepted"
+2026-07-13 14:47:00 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://smartshop.lk-ea.com/engem-fan-regulator-5-step-2m-white.html (reason=insufficient_core_fields)
+2026-07-13 14:47:00 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/engem-switch-2-way-6a-1m-white.html "HTTP/1.1 202 Accepted"
+2026-07-13 14:47:01 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://smartshop.lk-ea.com/engem-switch-2-way-6a-1m-white.html (reason=insufficient_core_fields)
+2026-07-13 14:47:14 | ERROR   | b2b-agent | [UNIVERSAL] Error on https://smartshop.lk-ea.com/engem-3-pin-socket-6a-with-isi-white.html: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+2026-07-13 14:47:15 | ERROR   | b2b-agent | [UNIVERSAL] Error on https://smartshop.lk-ea.com/engem-blank-off-unit-1m-white.html: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+2026-07-13 14:47:15 | ERROR   | b2b-agent | [UNIVERSAL] Error on https://smartshop.lk-ea.com/engem-3-pin-socket-6a-with-isi-stone-grey-cb93602cs06.html: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+2026-07-13 14:47:16 | ERROR   | b2b-agent | [UNIVERSAL] Error on https://smartshop.lk-ea.com/engem-switch-2-way-6a-1m-white.html: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+2026-07-13 14:47:17 | ERROR   | b2b-agent | [UNIVERSAL] Error on https://smartshop.lk-ea.com/entice-3-pin-socket-6a-with-isi-cha-grey.html: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+2026-07-13 14:47:17 | ERROR   | b2b-agent | [UNIVERSAL] Error on https://smartshop.lk-ea.com/entice-switch-10a-2-way-1m-cha-grey.html: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+2026-07-13 14:47:17 | ERROR   | b2b-agent | [UNIVERSAL] Error on https://smartshop.lk-ea.com/engem-fan-regulator-5-step-2m-white.html: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+2026-07-13 14:47:18 | ERROR   | b2b-agent | [UNIVERSAL] Error on https://smartshop.lk-ea.com/entice-1-2-module-grid-frame.html: Page.evaluate: Execution context was destroyed, most likely because of a navigation
+2026-07-13 14:47:19 | INFO    | universal-api | [SCRAPE] Done in 29.31s for https://smartshop.lk-ea.com/shop-by-category/modular-switches-and-sockets.html (3 items, platform=b2b, site_type=generic_listing)
+2026-07-13 14:47:19 | INFO    | metrics | [METRICS] https://smartshop.lk-ea.com/shop-by-category/modular-switches-and-sockets.html {'request_total_ms': 29311.6, 'seed_fetch_ms': 403.9, 'discovery_ms': 3768.7, 'http_fetch_ms': 28496.7, 'parse_ms': 7722.9, 'time_to_first_result_ms': 7033.7, 'browser_launch_ms': 5908.7, 'detail_phase_ms': 27505.9, 'http_attempts': 14, 'http_successes': 14, 'http_discovery_used': 1, 'discovery_strategy:platform_html': 1, 'queued_count': 13, 'discovered_count': 13, 'browser_fallbacks': 10, 'browser_fallback_reason:insufficient_core_fields': 10, 'browser_navigations_avoided': 3, 'http_rich_success': 3, 'browser_launches': 1, 'contexts_created': 1, 'pages_created': 10, 'browser_navigations': 10, 'extracted_count': 3, 'valid_count': 3, 'images_found': 3, 'pdfs_found': 3}
+INFO:     127.0.0.1:61742 - "POST /scrape/universal HTTP/1.1" 200 OK
+2026-07-13 14:48:24 | INFO    | universal-api | [SCRAPE] Request received for: https://eshop.se.com/in/ (limit=10)
+2026-07-13 14:48:24 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/ "HTTP/1.1 200 OK"
+2026-07-13 14:48:28 | INFO    | b2b-agent | [UNIVERSAL-HTTP] platform=magento strategy=generic_html found 65 links on seed page (no browser opened)
+2026-07-13 14:48:28 | INFO    | b2b-agent | [UNIVERSAL] Discovered 13 candidate links (limit=10, http_first=True). Draining extraction queue...
+2026-07-13 14:48:28 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/shop-by-category/residential-small-business.html "HTTP/1.1 200 OK"
+2026-07-13 14:48:28 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/shop-by-category/industrial-automation-control.html "HTTP/1.1 200 OK"
+2026-07-13 14:48:28 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/shop-by-category/low-voltage-products.html "HTTP/1.1 200 OK"
+2026-07-13 14:48:29 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/shop-by-category/others.html "HTTP/1.1 200 OK"
+2026-07-13 14:48:29 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/shop-by-category/services-spare-parts.html "HTTP/1.1 200 OK"
+2026-07-13 14:48:29 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/avataron-10a-1g-bell-push-switch-we.html "HTTP/1.1 200 OK"
+2026-07-13 14:48:29 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/anubhav26-b2c "HTTP/1.1 200 OK"
+2026-07-13 14:48:29 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/shop-by-category/electrical-protection-fd.html "HTTP/1.1 200 OK"
+2026-07-13 14:48:29 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/shop-by-category/ups.html "HTTP/1.1 200 OK"
+2026-07-13 14:48:29 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/anubhav26-b2b "HTTP/1.1 200 OK"
+2026-07-13 14:48:31 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://eshop.se.com/in/shop-by-category/others.html (reason=insufficient_core_fields)
+2026-07-13 14:48:34 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://eshop.se.com/in/shop-by-category/low-voltage-products.html (reason=insufficient_core_fields)
+2026-07-13 14:48:34 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://eshop.se.com/in/shop-by-category/industrial-automation-control.html (reason=insufficient_core_fields)
+2026-07-13 14:48:34 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://eshop.se.com/in/shop-by-category/residential-small-business.html (reason=insufficient_core_fields)
+2026-07-13 14:48:34 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://eshop.se.com/in/shop-by-category/services-spare-parts.html (reason=insufficient_core_fields)
+2026-07-13 14:48:34 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://eshop.se.com/in/shop-by-category/electrical-protection-fd.html (reason=insufficient_core_fields)
+2026-07-13 14:48:34 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://eshop.se.com/in/shop-by-category/ups.html (reason=insufficient_core_fields)
+2026-07-13 14:48:36 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://eshop.se.com/in/avataron-10a-1g-bell-push-switch-we.html
+2026-07-13 14:48:36 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://eshop.se.com/in/anubhav26-b2c (reason=insufficient_core_fields)
+2026-07-13 14:48:36 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/wiser-smart-doorbell.html "HTTP/1.1 200 OK"
+2026-07-13 14:48:39 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://eshop.se.com/in/anubhav26-b2b (reason=insufficient_core_fields)
+2026-07-13 14:48:39 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://eshop.se.com/in/wiser-smart-doorbell.html
+2026-07-13 14:48:39 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/easy9-2p-40a-30ma-ac-240v-rccb.html "HTTP/1.1 200 OK"
+2026-07-13 14:48:44 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://eshop.se.com/in/easy9-2p-40a-30ma-ac-240v-rccb.html
+2026-07-13 14:48:45 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/switch-miluz-zeta-10a-1-way-1-module-white.html "HTTP/1.1 200 OK"
+2026-07-13 14:48:51 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://eshop.se.com/in/switch-miluz-zeta-10a-1-way-1-module-white.html
+2026-07-13 14:48:57 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://eshop.se.com/in/shop-by-category/low-voltage-products.html score=0 signals=['many_distinct_prices:24', 'repeated_cards:60']
+2026-07-13 14:48:57 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://eshop.se.com/in/shop-by-category/ups.html score=0 signals=['many_distinct_prices:23', 'repeated_cards:60']
+2026-07-13 14:48:57 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://eshop.se.com/in/shop-by-category/industrial-automation-control.html score=0 signals=['many_distinct_prices:24', 'repeated_cards:60']
+2026-07-13 14:48:57 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://eshop.se.com/in/shop-by-category/electrical-protection-fd.html score=0 signals=['many_distinct_prices:24', 'repeated_cards:60']
+2026-07-13 14:48:57 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://eshop.se.com/in/shop-by-category/services-spare-parts.html score=0 signals=['many_distinct_prices:24', 'repeated_cards:60']
+2026-07-13 14:48:57 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://eshop.se.com/in/shop-by-category/residential-small-business.html score=0 signals=['many_distinct_prices:24', 'repeated_cards:60']
+2026-07-13 14:48:57 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://eshop.se.com/in/anubhav26-b2c score=0 signals=['many_distinct_prices:92', 'repeated_cards:406']
+2026-07-13 14:48:57 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://eshop.se.com/in/shop-by-category/others.html score=0 signals=['many_distinct_prices:24', 'repeated_cards:60']
+2026-07-13 14:48:57 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://eshop.se.com/in/anubhav26-b2b score=0 signals=['many_distinct_prices:160', 'repeated_cards:486']
+2026-07-13 14:49:00 | INFO    | universal-api | [SCRAPE] Done in 36.41s for https://eshop.se.com/in/ (4 items, platform=b2b, site_type=generic_listing)
+2026-07-13 14:49:00 | INFO    | metrics | [METRICS] https://eshop.se.com/in/ {'request_total_ms': 36413.8, 'seed_fetch_ms': 575.8, 'discovery_ms': 4444.5, 'http_fetch_ms': 10661.7, 'parse_ms': 69996.2, 'time_to_first_result_ms': 11962.0, 'browser_launch_ms': 6596.3, 'detail_phase_ms': 33513.4, 'http_attempts': 14, 'http_successes': 14, 'http_discovery_used': 1, 'discovery_strategy:generic_html': 1, 'queued_count': 13, 'discovered_count': 13, 'browser_fallbacks': 9, 'browser_fallback_reason:insufficient_core_fields': 9, 'browser_navigations_avoided': 4, 'http_rich_success': 4, 'browser_launches': 1, 'contexts_created': 1, 'pages_created': 9, 'browser_navigations': 9, 'invalid_page_count': 9, 'category_pages_rejected': 9, 'extracted_count': 4, 'valid_count': 4, 'images_found': 4, 'pdfs_found': 4}
+INFO:     127.0.0.1:55797 - "POST /scrape/universal HTTP/1.1" 200 OK
+2026-07-13 14:52:07 | INFO    | universal-api | [SCRAPE] Request received for: https://www.siemens.com/en-gb/products/low-voltage/ (limit=10)
+2026-07-13 14:52:08 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-gb/products/low-voltage/ "HTTP/1.1 200 OK"
+2026-07-13 14:52:08 | INFO    | b2b-agent | [UNIVERSAL-HTTP] platform=manufacturer strategy=generic_html found 11 links on seed page (no browser opened)
+2026-07-13 14:52:08 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-us/products/low-voltage/ "HTTP/1.1 200 OK"
+2026-07-13 14:52:08 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-gb/products/ "HTTP/1.1 200 OK"
+2026-07-13 14:52:08 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.siemens.com/en-gb/products/ (reason=insufficient_core_fields)
+2026-07-13 14:52:11 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.siemens.com/en-us/products/low-voltage/ (reason=insufficient_core_fields)
+2026-07-13 14:52:11 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-gb/products/low-voltage/?p=2 "HTTP/1.1 200 OK"
+2026-07-13 14:52:11 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-gb/products/low-voltage/sem3-branch-circuit-meters-accessories/ "HTTP/1.1 200 OK"
+2026-07-13 14:52:11 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-gb/products/low-voltage/digital-solutions-and-services/ "HTTP/1.1 200 OK"
+2026-07-13 14:52:11 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-gb/products/sem3t-thermal-monitoring/ "HTTP/1.1 200 OK"
+2026-07-13 14:52:11 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-gb/products/low-voltage/#4KMhLLFYPwCzfct0ar61vC "HTTP/1.1 200 OK"
+2026-07-13 14:52:11 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-gb/products/low-voltage/electrical-power-monitoring-system-software/ "HTTP/1.1 200 OK"
+2026-07-13 14:52:12 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.siemens.com/en-gb/products/low-voltage/sem3-branch-circuit-meters-accessories/ (reason=insufficient_core_fields)
+2026-07-13 14:52:12 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.siemens.com/en-gb/products/low-voltage/digital-solutions-and-services/ (reason=insufficient_core_fields)
+2026-07-13 14:52:12 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.siemens.com/en-gb/products/low-voltage/#4KMhLLFYPwCzfct0ar61vC (reason=insufficient_core_fields)
+2026-07-13 14:52:12 | INFO    | b2b-agent | [UNIVERSAL] Discovered 11 candidate links (limit=10, http_first=True). Draining extraction queue...
+2026-07-13 14:52:12 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.siemens.com/en-gb/products/low-voltage/electrical-power-monitoring-system-software/ (reason=insufficient_core_fields)
+2026-07-13 14:52:12 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.siemens.com/en-gb/products/sem3t-thermal-monitoring/ (reason=insufficient_core_fields)
+2026-07-13 14:52:12 | INFO    | httpx | HTTP Request: GET https://siemens.com/en-us/products/low-voltage/complex-electrical-solutions "HTTP/1.1 301 Moved Permanently"
+2026-07-13 14:52:12 | INFO    | httpx | HTTP Request: GET https://siemens.com/en-us/products/low-voltage/bimpower "HTTP/1.1 301 Moved Permanently"
+2026-07-13 14:52:12 | INFO    | httpx | HTTP Request: GET https://siemens.com/en-us/products/low-voltage/power-quality-meters-accessories "HTTP/1.1 301 Moved Permanently"
+2026-07-13 14:52:14 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-us/products/low-voltage/bimpower "HTTP/1.1 302 Moved Temporarily"
+2026-07-13 14:52:14 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-us/products/low-voltage/complex-electrical-solutions "HTTP/1.1 302 Moved Temporarily"
+2026-07-13 14:52:14 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-us/products/low-voltage/power-quality-meters-accessories "HTTP/1.1 302 Moved Temporarily"
+2026-07-13 14:52:14 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-us/products/low-voltage/bimpower/ "HTTP/1.1 200 OK"
+2026-07-13 14:52:14 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-us/products/low-voltage/power-quality-meters-accessories/ "HTTP/1.1 200 OK"
+2026-07-13 14:52:14 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-us/products/low-voltage/complex-electrical-solutions/ "HTTP/1.1 200 OK"
+2026-07-13 14:52:15 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://siemens.com/en-us/products/low-voltage/bimpower (reason=insufficient_core_fields)
+2026-07-13 14:52:15 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://siemens.com/en-us/products/low-voltage/power-quality-meters-accessories (reason=insufficient_core_fields)
+2026-07-13 14:52:15 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://siemens.com/en-us/products/low-voltage/complex-electrical-solutions (reason=insufficient_core_fields)
+2026-07-13 14:53:08 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://www.siemens.com/en-us/products/low-voltage/ score=-1 signals=['repeated_cards:28']
+2026-07-13 14:53:09 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://www.siemens.com/en-gb/products/low-voltage/#4KMhLLFYPwCzfct0ar61vC score=-1 signals=['repeated_cards:28']
+2026-07-13 14:53:09 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-us/products/low-voltage/solarready-meter-combo-safety-recall/ "HTTP/1.1 200 OK"
+2026-07-13 14:53:09 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.siemens.com/en-us/products/low-voltage/solarready-meter-combo-safety-recall/ (reason=insufficient_core_fields)
+2026-07-13 14:53:09 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://www.siemens.com/en-gb/products/ score=0 signals=['pagination_controls', 'filter_sidebar']
+2026-07-13 14:53:18 | INFO    | universal-api | [SCRAPE] Done in 70.49s for https://www.siemens.com/en-gb/products/low-voltage/ (8 items, platform=b2b, site_type=generic_listing)
+2026-07-13 14:53:18 | INFO    | metrics | [METRICS] https://www.siemens.com/en-gb/products/low-voltage/ {'request_total_ms': 70493.6, 'seed_fetch_ms': 361.9, 'http_fetch_ms': 40683.5, 'parse_ms': 5670.6, 'discovery_ms': 4696.7, 'browser_launch_ms': 6455.6, 'time_to_first_result_ms': 61479.9, 'detail_phase_ms': 67617.8, 'http_attempts': 13, 'http_successes': 13, 'http_discovery_used': 1, 'discovery_strategy:generic_html': 1, 'queued_count': 11, 'browser_fallbacks': 11, 'browser_fallback_reason:insufficient_core_fields': 11, 'discovered_count': 11, 'browser_launches': 1, 'contexts_created': 1, 'pages_created': 11, 'browser_navigations': 11, 'invalid_page_count': 3, 'category_pages_rejected': 3, 'extracted_count': 8, 'valid_count': 8, 'images_found': 18, 'pdfs_found': 3}
+INFO:     127.0.0.1:62787 - "POST /scrape/universal HTTP/1.1" 200 OK
+2026-07-13 14:54:18 | INFO    | universal-api | [SCRAPE] Request received for: https://www.industrybuying.com/lp/5-hp-water-pump (limit=10)
+2026-07-13 14:54:19 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/lp/5-hp-water-pump "HTTP/1.1 200 OK"
+2026-07-13 14:54:24 | INFO    | b2b-agent | [UNIVERSAL-HTTP] platform=angular_spa strategy=generic_html found 50 links on seed page (no browser opened)
+2026-07-13 14:54:24 | INFO    | b2b-agent | [UNIVERSAL] Discovered 13 candidate links (limit=10, http_first=True). Draining extraction queue...
+2026-07-13 14:54:24 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/faq "HTTP/1.1 200 OK"
+2026-07-13 14:54:25 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/water-pump-sets-oem-FAM246687 "HTTP/1.1 200 OK"
+2026-07-13 14:54:25 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/borewell-submersible-pumps-yash-FAM189698 "HTTP/1.1 200 OK"
+2026-07-13 14:54:25 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.industrybuying.com/faq (reason=insufficient_core_fields)
+2026-07-13 14:54:27 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.industrybuying.com/water-pump-sets-oem-FAM246687 (reason=insufficient_core_fields)
+2026-07-13 14:54:27 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/borewell-submersible-pumps-waaree-FAM219810 "HTTP/1.1 200 OK"
+2026-07-13 14:54:27 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/borewell-submersible-pumps-yash-FAM189696 "HTTP/1.1 200 OK"
+2026-07-13 14:54:27 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/borewell-submersible-pumps-havells-FAM133522 "HTTP/1.1 200 OK"
+2026-07-13 14:54:27 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/offers/b2b-consumables-best-deals "HTTP/1.1 200 OK"
+2026-07-13 14:54:27 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/borewell-submersible-pumps-havells-FAM146308 "HTTP/1.1 200 OK"
+2026-07-13 14:54:27 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/borewell-submersible-pumps-waaree-FAM219797 "HTTP/1.1 200 OK"
+2026-07-13 14:54:27 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/offers "HTTP/1.1 200 OK"
+2026-07-13 14:54:28 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.industrybuying.com/borewell-submersible-pumps-yash-FAM189696 (reason=insufficient_core_fields)
+2026-07-13 14:54:28 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.industrybuying.com/borewell-submersible-pumps-yash-FAM189698 (reason=insufficient_core_fields)
+2026-07-13 14:54:29 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.industrybuying.com/borewell-submersible-pumps-havells-FAM133522 (reason=insufficient_core_fields)
+2026-07-13 14:54:30 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.industrybuying.com/offers/b2b-consumables-best-deals
+2026-07-13 14:54:30 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.industrybuying.com/borewell-submersible-pumps-waaree-FAM219797 (reason=insufficient_core_fields)
+2026-07-13 14:54:30 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.industrybuying.com/borewell-submersible-pumps-havells-FAM146308 (reason=insufficient_core_fields)
+2026-07-13 14:54:30 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/borewell-submersible-pumps-yash-FAM189700 "HTTP/1.1 200 OK"
+2026-07-13 14:54:30 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.industrybuying.com/borewell-submersible-pumps-waaree-FAM219810 (reason=insufficient_core_fields)
+2026-07-13 14:54:32 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.industrybuying.com/borewell-submersible-pumps-yash-FAM189700 (reason=insufficient_core_fields)
+2026-07-13 14:54:33 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.industrybuying.com/offers
+2026-07-13 14:54:34 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/borewell-submersible-pumps-waaree-FAM219871 "HTTP/1.1 200 OK"
+2026-07-13 14:54:36 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.industrybuying.com/borewell-submersible-pumps-waaree-FAM219871 (reason=insufficient_core_fields)
+2026-07-13 14:54:44 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://www.industrybuying.com/faq score=1 signals=[]
+2026-07-13 14:54:44 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://www.industrybuying.com/water-pump-sets-oem-FAM246687 score=1 signals=['many_distinct_prices:6', 'pagination_controls']
+2026-07-13 14:54:45 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/borewell-submersible-pumps-waaree-FAM219820 "HTTP/1.1 200 OK"
+2026-07-13 14:54:46 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.industrybuying.com/borewell-submersible-pumps-waaree-FAM219820 (reason=insufficient_core_fields)
+2026-07-13 14:54:56 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://www.industrybuying.com/borewell-submersible-pumps-waaree-FAM219797 score=1 signals=['many_distinct_prices:8', 'pagination_controls']
+2026-07-13 14:54:56 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://www.industrybuying.com/borewell-submersible-pumps-havells-FAM146308 score=1 signals=['many_distinct_prices:7', 'pagination_controls']
+2026-07-13 14:54:56 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://www.industrybuying.com/borewell-submersible-pumps-waaree-FAM219810 score=1 signals=['many_distinct_prices:7', 'pagination_controls']
+2026-07-13 14:54:56 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://www.industrybuying.com/borewell-submersible-pumps-havells-FAM133522 score=1 signals=['many_distinct_prices:14', 'pagination_controls']
+2026-07-13 14:55:01 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://www.industrybuying.com/borewell-submersible-pumps-waaree-FAM219871 score=1 signals=['many_distinct_prices:15', 'pagination_controls']
+2026-07-13 14:55:07 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://www.industrybuying.com/borewell-submersible-pumps-waaree-FAM219820 score=1 signals=['many_distinct_prices:11', 'pagination_controls']
+2026-07-13 14:55:08 | INFO    | universal-api | [SCRAPE] Done in 49.96s for https://www.industrybuying.com/lp/5-hp-water-pump (5 items, platform=b2b, site_type=b2b)
+2026-07-13 14:55:08 | INFO    | metrics | [METRICS] https://www.industrybuying.com/lp/5-hp-water-pump {'request_total_ms': 49957.0, 'seed_fetch_ms': 1476.3, 'discovery_ms': 6293.5, 'http_fetch_ms': 27893.3, 'parse_ms': 27723.1, 'time_to_first_result_ms': 11709.3, 'browser_launch_ms': 6058.7, 'detail_phase_ms': 48898.7, 'http_attempts': 14, 'http_successes': 14, 'http_discovery_used': 1, 'discovery_strategy:generic_html': 1, 'queued_count': 13, 'discovered_count': 13, 'browser_fallbacks': 11, 'browser_fallback_reason:insufficient_core_fields': 11, 'browser_navigations_avoided': 2, 'http_rich_success': 2, 'browser_launches': 1, 'contexts_created': 1, 'pages_created': 11, 'browser_navigations': 11, 'invalid_page_count': 8, 'category_pages_rejected': 8, 'extracted_count': 5, 'valid_count': 5, 'images_found': 11, 'pdfs_found': 0}
+INFO:     127.0.0.1:60376 - "POST /scrape/universal HTTP/1.1" 200 OK

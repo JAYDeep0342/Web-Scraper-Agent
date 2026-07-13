@@ -1,0 +1,79 @@
+16:47:44 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/lp/5-hp-water-pump "HTTP/2 200 OK"
+16:47:49 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/faq "HTTP/2 200 OK"
+16:47:50 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/water-pump-sets-oem-FAM246687 "HTTP/2 200 OK"
+16:47:50 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/borewell-submersible-pumps-waaree-FAM219810 "HTTP/2 200 OK"
+16:47:50 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/borewell-submersible-pumps-yash-FAM189698 "HTTP/2 200 OK"
+16:47:50 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/borewell-submersible-pumps-yash-FAM189696 "HTTP/2 200 OK"
+16:47:50 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/borewell-submersible-pumps-yash-FAM189700 "HTTP/2 200 OK"
+16:47:52 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/borewell-submersible-pumps-havells-FAM146308 "HTTP/2 200 OK"
+16:47:53 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/borewell-submersible-pumps-havells-FAM133522 "HTTP/2 200 OK"
+16:47:53 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/offers "HTTP/2 200 OK"
+16:47:53 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/offers/b2b-consumables-best-deals "HTTP/2 200 OK"
+16:48:08 | WARNING | b2b-agent | [B2B-PRODUCT-GOTO] Failed to navigate to https://www.industrybuying.com/faq: Page.goto: Timeout 10000ms exceeded.
+Call log:
+navigating to "https://www.industrybuying.com/faq", waiting until "domcontentloaded"
+
+16:48:08 | WARNING | b2b-agent | [B2B-PRODUCT-GOTO] Failed to navigate to https://www.industrybuying.com/water-pump-sets-oem-FAM246687: Page.goto: Timeout 10000ms exceeded.
+Call log:
+navigating to "https://www.industrybuying.com/water-pump-sets-oem-FAM246687", waiting until "domcontentloaded"
+
+16:48:08 | WARNING | b2b-agent | [B2B-PRODUCT-GOTO] Failed to navigate to https://www.industrybuying.com/borewell-submersible-pumps-yash-FAM189696: Page.goto: Timeout 10000ms exceeded.
+Call log:
+navigating to "https://www.industrybuying.com/borewell-submersible-pumps-yash-FAM189696", waiting until "domcontentloaded"
+
+16:48:19 | WARNING | b2b-agent | [B2B-PRODUCT-GOTO] Failed to navigate to https://www.industrybuying.com/borewell-submersible-pumps-waaree-FAM219820: Page.goto: Timeout 10000ms exceeded.
+Call log:
+navigating to "https://www.industrybuying.com/borewell-submersible-pumps-waaree-FAM219820", waiting until "domcontentloaded"
+
+16:48:20 | WARNING | b2b-agent | [UNIVERSAL] Per-product deadline (12s) exceeded, skipping: https://www.industrybuying.com/borewell-submersible-pumps-waaree-FAM219810
+[pool pre-warmed in 3335.2 ms — simulating a long-running server that already paid this cost at startup]
+
+===== BENCHMARK: SPRINT4-INDUSTRYBUYING =====
+url=https://www.industrybuying.com/lp/5-hp-water-pump limit=10
+products_returned=4
+wall_clock_ms=79316.1  (79.32s)
+  browser_concurrency_limit = 3
+  browser_deadline_exceeded = 1
+  browser_fallback_reason:insufficient_core_fields = 8
+  browser_fallback_reason:learned_always_needs_browser = 3
+  browser_fallbacks = 11
+  browser_launch_ms = 6009.8
+  browser_launches = 1
+  browser_navigations = 11
+  browser_navigations_avoided = 2
+  category_pages_rejected = 4
+  contexts_created = 1
+  detail_phase_ms = 77747.5
+  discovered_count = 13
+  discovery_ms = 6893.9
+  discovery_strategy:generic_html = 1
+  extracted_count = 4
+  http_attempts = 11
+  http_detail_skipped_learned = 3
+  http_discovery_used = 1
+  http_fetch_ms = 18442.2
+  http_rich_success = 2
+  http_successes = 11
+  invalid_page_count = 4
+  pages_acquired_from_pool = 7
+  pages_created = 4
+  parse_ms = 19961.9
+  products_per_sec = 0.04
+  queued_count = 13
+  request_total_ms = 100146.3
+  seed_fetch_ms = 2050.5
+  success_rate_pct = 30.8
+  system = {'cpu_percent': 98.0, 'cpu_count': 4, 'ram_available_mb': 1714.0, 'ram_percent_used': 89.5}
+  time_to_first_result_ms = 12861.5
+  time_to_last_result_ms = 51651.4
+data_quality: specs=2/4 images=4/4 price=4/4 docs=0/4
+  sample: 'Sillverton 65 GSM A4 Copier Paper (Pack of 10 Ream)' price='INR 1847' specs=17 imgs=1
+  sample: 'Fulcrum 10mm Long T-Socket Spanner Mirror Finish with Comfortable Moulded Handle' price='INR 79' specs=13 imgs=1
+  sample: 'Yash 100 mm Bore Three Phase Water Filled Borewell Submersible Pump, YM-5' price='₹14,159' specs=0 imgs=3
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x0000024053555360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed

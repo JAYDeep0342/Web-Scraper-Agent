@@ -1,0 +1,101 @@
+15:55:48 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/search?q=laptop "HTTP/1.1 200 OK"
+15:55:50 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/dell-15-previously-inspiron-intel-core-i5-13th-gen-1334u-16-gb-512-gb-ssd-windows-11-home-dc15250-db15250-thin-light-laptop/p/itm1e2ed725033ec?pid=COMHDXXUUWHHAY26 "HTTP/1.1 200 OK"
+15:55:50 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/acer-aspire-15-lite-i5-14th-gen-intel-core-5-210h-16-gb-512-gb-ssd-windows-11-home-al15-52h-notebook/p/itmce37631ab66da?pid=COMHMYD8FQU2Z8QG "HTTP/1.1 200 OK"
+15:55:50 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/hp-omnibook-3-2k-wuxga-snapdragon-x-16-gb-512-gb-ssd-windows-11-home-14-hz0024qu-laptop/p/itmbd5346cd09abc?pid=COMHZGK2ACSECZB5 "HTTP/1.1 200 OK"
+15:55:50 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/asus-expertbook-amd-ryzen-5-hexa-core-150-16-gb-512-gb-ssd-windows-11-home-pm1403cda-s60409ws-laptop/p/itm8789b27726a36?pid=COMHHT9GWD9DNZDZ "HTTP/1.1 200 OK"
+15:55:51 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/lenovo-ideapad-slim-3-1yr-adp-snapdragon-x-16-gb-1-tb-ssd-windows-11-home-15q8x10-thin-light-laptop/p/itm9f8e47980095e?pid=COMHHDEES8YNG4HP "HTTP/1.1 200 OK"
+15:55:51 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/asus-vivobook-s14-2025-office-2024-m365-basic-ai-pc-backlit-keyboard-intel-core-ultra-5-225h-16-gb-512-gb-ssd-windows-11-home-s3407ca-ly057ws-thin-light-laptop/p/itma23ab93a3f665?pid=COMH9SJ9DFFGUEHU "HTTP/1.1 200 OK"
+15:55:51 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/asus-expertbook-p1-1-yr-adp-i3-14th-gen-intel-core-3-13th-gen-1315u-8-gb-512-gb-ssd-windows-11-home-p1503cva-s70501ws-thin-light-laptop/p/itm5b59a30b4c016?pid=COMH8Z2QADYUVZN8 "HTTP/1.1 200 OK"
+15:55:51 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/hp-victus-intel-core-i5-13th-gen-13420h-16-gb-512-gb-ssd-windows-11-home-6-graphics-nvidia-geforce-rtx-4050-144-hz-15-fa2381tx-15-fa2701tx-15-fa1278tx-gaming-laptop/p/itm12155252a3140?pid=COMH8Z22GGEQZBVQ "HTTP/1.1 200 OK"
+15:55:51 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/asus-expertbook-p1-i3-14th-gen-1-yr-adp-intel-core-3-gen-100u-8-gb-512-gb-ssd-windows-11-home-p1403cva-s61821ws-thin-light-laptop/p/itm2be4c7e3b9728?pid=COMHGYAFPJ2BGX6H "HTTP/1.1 200 OK"
+15:55:51 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/hp-amd-ryzen-5-quad-core-7520u-8-gb-512-gb-ssd-windows-11-home-15-fc0805au-thin-light-laptop/p/itm044828973e180?pid=COMHH6Q4E6HYUURM "HTTP/1.1 200 OK"
+15:55:53 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/hp-15-intel-core-i5-13th-gen-1335u-16-gb-512-gb-ssd-windows-11-home-15-fd0576tu-15-fd0467tu-thin-light-laptop/p/itm3d552029526ba?pid=COMH8QXWHJRQKR6P "HTTP/1.1 200 OK"
+15:55:55 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/samsung-galaxy-book4-metal-intel-core-i5-13th-gen-1335u-16-gb-512-gb-ssd-windows-11-home-np750xgj-thin-light-laptop/p/itm1df5212efb9fc?pid=COMGZUYDGFJGHZR4 "HTTP/1.1 200 OK"
+15:55:55 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/lenovo-chromebook-11ijl9-intel-celeron-dual-core-n4500-4-gb-64-gb-emmc-storage-chrome-os/p/itmd2a376187074e?pid=COMHCYMG83BGNQHH "HTTP/1.1 200 OK"
+[pool pre-warmed in 3620.9 ms — simulating a long-running server that already paid this cost at startup]
+
+===== BENCHMARK: FLIPKART-VIA-UNIVERSAL =====
+url=https://www.flipkart.com/search?q=laptop limit=10
+products_returned=10
+wall_clock_ms=9964.1  (9.96s)
+  browser_concurrency_limit = 3
+  browser_navigations_avoided = 13
+  detail_phase_ms = 9963.0
+  discovered_count = 13
+  discovery_ms = 2716.2
+  discovery_strategy:jsonld_itemlist = 1
+  extracted_count = 10
+  http_attempts = 14
+  http_core_success = 13
+  http_discovery_used = 1
+  http_fetch_ms = 29567.6
+  http_successes = 14
+  parse_ms = 24599.8
+  products_per_sec = 1.0
+  queued_count = 13
+  request_total_ms = 9964.2
+  seed_fetch_ms = 1489.5
+  success_rate_pct = 76.9
+  system = {'cpu_percent': 97.7, 'cpu_count': 4, 'ram_available_mb': 1761.6, 'ram_percent_used': 89.2}
+  time_to_first_result_ms = 5184.8
+  time_to_last_result_ms = 8249.9
+data_quality: specs=0/10 images=10/10 price=10/10 docs=0/10
+  sample: 'DELL 15 (Previously Inspiron) Intel Core i5 13th Gen 1334U - (16 GB/512 GB SSD/Windows 11 Home) DC15250 / DB15250 Thin and Light Laptop' price='INR 66990' specs=0 imgs=5
+  sample: 'Acer Aspire 15 Lite(i5 14th Gen) Intel Core 5 210H - (16 GB/512 GB SSD/Windows 11 Home) AL15-52H Notebook' price='INR 56990' specs=0 imgs=5
+  sample: 'HP Omnibook 3 2K WUXGA Snapdragon X - (16 GB/512 GB SSD/Windows 11 Home) Omnibook 3 14-hz0024QU Laptop' price='INR 68990' specs=0 imgs=5
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000002689F7C5360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000002689F7C5360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000002689F7C5360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000002689F7C5360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000002689F7C5360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000002689F7C5360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000002689F7C5360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000002689F7C5360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed

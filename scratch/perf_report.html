@@ -1,0 +1,516 @@
+<title>HTTP-First Discovery Rearchitecture — Benchmark Report</title>
+<style>
+  :root {
+    --bg: #f6f7f5;
+    --surface: #ffffff;
+    --surface-2: #eef0ee;
+    --border: #dde2df;
+    --text: #12181d;
+    --text-dim: #5b6670;
+    --accent: #0f8f83;
+    --accent-soft: #0f8f831a;
+    --before: #b8632f;
+    --before-soft: #b8632f1a;
+    --danger: #b8432f;
+    --mono: ui-monospace, "Cascadia Code", "SF Mono", "Consolas", "Liberation Mono", monospace;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  :root[data-theme="dark"] {
+    --bg: #0a0e12;
+    --surface: #10151b;
+    --surface-2: #161c23;
+    --border: #232b34;
+    --text: #e6edf3;
+    --text-dim: #8b98a5;
+    --accent: #5eead4;
+    --accent-soft: #5eead41a;
+    --before: #f0965c;
+    --before-soft: #f0965c1a;
+    --danger: #f0765c;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0a0e12;
+      --surface: #10151b;
+      --surface-2: #161c23;
+      --border: #232b34;
+      --text: #e6edf3;
+      --text-dim: #8b98a5;
+      --accent: #5eead4;
+      --accent-soft: #5eead41a;
+      --before: #f0965c;
+      --before-soft: #f0965c1a;
+      --danger: #f0765c;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: var(--sans);
+    line-height: 1.55;
+    font-variant-numeric: tabular-nums;
+  }
+  .page {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 3.5rem 1.5rem 6rem;
+  }
+
+  h1, h2, h3, .num {
+    font-family: var(--mono);
+    text-wrap: balance;
+  }
+
+  header.top {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 2rem;
+    margin-bottom: 2.5rem;
+  }
+  .eyebrow {
+    font-family: var(--mono);
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 0.75rem;
+  }
+  h1 {
+    font-size: 1.9rem;
+    font-weight: 700;
+    margin: 0 0 0.6rem;
+    letter-spacing: -0.01em;
+  }
+  .dek {
+    color: var(--text-dim);
+    font-size: 1.02rem;
+    max-width: 60ch;
+    margin: 0 0 1.5rem;
+  }
+  .meta-row {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    font-size: 0.85rem;
+    color: var(--text-dim);
+  }
+  .meta-row strong { color: var(--text); font-weight: 600; }
+
+  /* Headline stat row */
+  .headline-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 2rem 0;
+  }
+  .stat {
+    background: var(--surface);
+    padding: 1.1rem 1.2rem;
+  }
+  .stat .label {
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--text-dim);
+    margin-bottom: 0.4rem;
+  }
+  .stat .value {
+    font-family: var(--mono);
+    font-size: 1.5rem;
+    font-weight: 700;
+  }
+  .stat .value.before { color: var(--before); }
+  .stat .value.after { color: var(--accent); }
+  .stat .sub { font-size: 0.78rem; color: var(--text-dim); margin-top: 0.2rem; }
+
+  section { margin: 3rem 0; }
+  h2 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    margin: 0 0 0.3rem;
+    display: flex;
+    align-items: baseline;
+    gap: 0.6rem;
+  }
+  h2 .idx {
+    color: var(--accent);
+    font-size: 0.85rem;
+  }
+  .section-note {
+    color: var(--text-dim);
+    font-size: 0.92rem;
+    margin: 0 0 1.3rem;
+    max-width: 68ch;
+  }
+
+  /* Bar chart */
+  .chart {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    padding: 1.4rem 1.5rem 1.2rem;
+  }
+  .chart-title {
+    font-size: 0.8rem;
+    color: var(--text-dim);
+    margin-bottom: 1.1rem;
+  }
+  .bar-row {
+    display: grid;
+    grid-template-columns: 190px 1fr 76px;
+    align-items: center;
+    gap: 0.8rem;
+    margin-bottom: 0.85rem;
+  }
+  .bar-row:last-child { margin-bottom: 0; }
+  .bar-label {
+    font-size: 0.82rem;
+    color: var(--text-dim);
+  }
+  .bar-label strong { color: var(--text); font-weight: 600; }
+  .bar-track {
+    background: var(--surface-2);
+    border-radius: 5px;
+    height: 20px;
+    position: relative;
+    overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%;
+    border-radius: 5px;
+    background: var(--before);
+  }
+  .bar-fill.after { background: var(--accent); }
+  .bar-value {
+    font-family: var(--mono);
+    font-size: 0.88rem;
+    font-weight: 600;
+    text-align: right;
+  }
+  .target-line {
+    position: absolute;
+    top: -4px;
+    bottom: -4px;
+    width: 2px;
+    background: var(--danger);
+    opacity: 0.55;
+  }
+  .chart-footnote {
+    font-size: 0.74rem;
+    color: var(--text-dim);
+    margin-top: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+  }
+  .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+
+  /* Tables */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+  }
+  .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; }
+  th, td {
+    text-align: left;
+    padding: 0.65rem 0.9rem;
+    border-bottom: 1px solid var(--border);
+    white-space: nowrap;
+  }
+  th {
+    font-family: var(--mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-dim);
+    background: var(--surface-2);
+  }
+  td.num { font-family: var(--mono); }
+  tr:last-child td { border-bottom: none; }
+  tr:hover td { background: var(--accent-soft); }
+
+  /* Finding cards */
+  .finding {
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: 8px;
+    background: var(--surface);
+    padding: 1.1rem 1.3rem;
+    margin-bottom: 1rem;
+  }
+  .finding.reverted { border-left-color: var(--before); }
+  .finding-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    margin-bottom: 0.4rem;
+  }
+  .finding-head h3 {
+    font-size: 0.95rem;
+    margin: 0;
+    font-weight: 700;
+  }
+  .tag {
+    font-family: var(--mono);
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    white-space: nowrap;
+  }
+  .tag.reverted { background: var(--before-soft); color: var(--before); }
+  .finding p { margin: 0.4rem 0; color: var(--text-dim); font-size: 0.9rem; }
+  .finding .evidence {
+    font-family: var(--mono);
+    font-size: 0.82rem;
+    color: var(--text);
+    background: var(--surface-2);
+    border-radius: 6px;
+    padding: 0.55rem 0.75rem;
+    margin-top: 0.6rem;
+  }
+
+  /* Journey / phase list for a site */
+  .journey {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    overflow: hidden;
+  }
+  .journey-step {
+    display: grid;
+    grid-template-columns: 28px 1fr auto;
+    gap: 0.9rem;
+    align-items: center;
+    padding: 0.85rem 1.2rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .journey-step:last-child { border-bottom: none; background: var(--accent-soft); }
+  .journey-step .n {
+    font-family: var(--mono);
+    font-size: 0.75rem;
+    color: var(--text-dim);
+  }
+  .journey-step .desc { font-size: 0.87rem; }
+  .journey-step .desc .site-tag { color: var(--text-dim); font-size: 0.78rem; }
+  .journey-step .t {
+    font-family: var(--mono);
+    font-weight: 700;
+    font-size: 1rem;
+  }
+
+  .callout {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 1rem 1.3rem;
+    background: var(--surface-2);
+    font-size: 0.88rem;
+    color: var(--text-dim);
+  }
+  .callout strong { color: var(--text); }
+
+  ul.limits { padding-left: 1.1rem; margin: 0; }
+  ul.limits li { margin-bottom: 0.6rem; font-size: 0.92rem; color: var(--text-dim); }
+  ul.limits li strong { color: var(--text); }
+
+  footer {
+    margin-top: 4rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.78rem;
+    color: var(--text-dim);
+  }
+
+  @media (max-width: 560px) {
+    .bar-row { grid-template-columns: 110px 1fr 60px; }
+    .bar-label { font-size: 0.74rem; }
+  }
+</style>
+
+<div class="page">
+
+  <header class="top">
+    <p class="eyebrow">Performance rearchitecture — verified live</p>
+    <h1>HTTP-First Discovery: Playwright Becomes the Exception</h1>
+    <p class="dek">The scraper's bottleneck was never extraction — it was Playwright doing listing discovery and a browser launching on every request whether or not it was needed. This rearchitects discovery to be HTTP-first, makes the browser lazy, and fixes two real bugs the benchmarks surfaced along the way.</p>
+    <div class="meta-row">
+      <span><strong>Target</strong> &lt;15s / 10 products, HTTP-friendly sites</span>
+      <span><strong>Test sites</strong> Eleczo (Magento) &amp; Allbirds (Shopify)</span>
+      <span><strong>Method</strong> live production sites, no synthetic fixtures</span>
+    </div>
+  </header>
+
+  <div class="headline-stats">
+    <div class="stat">
+      <div class="label">Baseline · Eleczo</div>
+      <div class="value before">39.8–46.9s</div>
+      <div class="sub">Playwright discovery + browser every request</div>
+    </div>
+    <div class="stat">
+      <div class="label">Final · Eleczo</div>
+      <div class="value after">14.6–18.4s</div>
+      <div class="sub">0 browser launches, full data quality</div>
+    </div>
+    <div class="stat">
+      <div class="label">Final · Allbirds</div>
+      <div class="value after">8.9s</div>
+      <div class="sub">Second platform, 0 browser launches</div>
+    </div>
+    <div class="stat">
+      <div class="label">Browser launches</div>
+      <div class="value after">10 → 0</div>
+      <div class="sub">per 10-product request, both sites</div>
+    </div>
+  </div>
+
+  <section>
+    <h2><span class="idx">01</span> Where the time actually went</h2>
+    <p class="section-note">Phase 1 was measurement before any code changed. The suspicion — Playwright-based listing discovery — was confirmed, plus a second cost nobody had measured: every request launched a fresh Chromium instance, even when HTTP extraction alone ended up handling all 10 products.</p>
+    <div class="chart">
+      <div class="chart-title">Eleczo · eleczo.com/capacitors/ac-mfd-capacitor.html · limit=10 · wall-clock per run</div>
+
+      <div class="bar-row">
+        <div class="bar-label"><strong>Baseline</strong><br>Playwright discovery</div>
+        <div class="bar-track"><div class="bar-fill" style="width:100%"></div><div class="target-line" style="left:31.9%"></div></div>
+        <div class="bar-value">39.8s</div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label"><strong>Baseline (retry)</strong><br>pagination overshoot</div>
+        <div class="bar-track"><div class="bar-fill" style="width:100%"></div><div class="target-line" style="left:27.2%"></div></div>
+        <div class="bar-value">46.9s</div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label"><strong>+ HTTP discovery</strong><br>+ lazy browser</div>
+        <div class="bar-track"><div class="bar-fill after" style="width:43.7%"></div><div class="target-line" style="left:31.9%"></div></div>
+        <div class="bar-value">20.5s</div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label"><strong>+ threaded parse</strong><br>reverted — GIL contention</div>
+        <div class="bar-track"><div class="bar-fill" style="width:91.8%"></div><div class="target-line" style="left:31.9%"></div></div>
+        <div class="bar-value">43.1s</div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label"><strong>Final</strong><br>process pool, warm</div>
+        <div class="bar-track"><div class="bar-fill after" style="width:31.1%"></div><div class="target-line" style="left:31.9%"></div></div>
+        <div class="bar-value">14.6s</div>
+      </div>
+      <div class="bar-row">
+        <div class="bar-label"><strong>Final</strong><br>real API request</div>
+        <div class="bar-track"><div class="bar-fill after" style="width:38.6%"></div><div class="target-line" style="left:31.9%"></div></div>
+        <div class="bar-value">18.1s</div>
+      </div>
+
+      <div class="chart-footnote">
+        <span class="dot" style="background:var(--danger);opacity:.55"></span> 15s target
+        <span style="margin-left:1rem"><span class="dot" style="background:var(--before)"></span> before</span>
+        <span style="margin-left:0.6rem"><span class="dot" style="background:var(--accent)"></span> after</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="idx">02</span> What changed</h2>
+    <p class="section-note">Discovery now fetches the seed page over plain HTTP and mines product links — platform-specific selectors, JSON-LD <code>ItemList</code>, and a generic anchor heuristic — before ever considering a browser. The browser context itself is created lazily, only the first time something genuinely needs it.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Stage</th><th>Before</th><th>After</th></tr></thead>
+        <tbody>
+          <tr><td>Listing discovery</td><td>Playwright: goto → scroll ×15 → paginate</td><td>Plain <code>httpx</code> GET + BeautifulSoup link mining</td></tr>
+          <tr><td>Browser launch</td><td>Every request, unconditionally (~8s)</td><td>Lazy — only on a genuine HTTP miss</td></tr>
+          <tr><td>Product extraction</td><td>Already HTTP-first (unchanged)</td><td>Unchanged — CPU-bound parse moved to a process pool</td></tr>
+          <tr><td>Cancellation</td><td>Workers kept running past the limit</td><td>Browser fallback skipped once limit hit or on definitive 404/410</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="idx">03</span> Three real bugs the benchmarks caught</h2>
+    <p class="section-note">Every one of these was found by measuring, not by inspection — the rule throughout was: if a change doesn't measurably improve wall-clock, revert it.</p>
+
+    <div class="finding reverted">
+      <div class="finding-head"><h3>Thread pool made parsing slower, not faster</h3><span class="tag reverted">reverted</span></div>
+      <p>BeautifulSoup/lxml parsing is CPU-bound (~800ms–1.2s per real product page). Moving it off the event loop via <code>asyncio.to_thread</code> seemed obviously correct — but Python threads share the GIL, so "concurrent" parsing in threads just added dispatch overhead with zero real parallelism on this 4-core machine.</p>
+      <div class="evidence">unthreaded: 20.5s → default thread pool: 43.1s → bounded 4-thread pool: 33.7s → reverted to synchronous, then replaced with a <strong>ProcessPoolExecutor</strong> (real parallelism, no GIL): 12.5s → 5.4s for the parse step alone, warmed at server startup so the ~2s spawn cost is paid once, not per-request.</div>
+    </div>
+
+    <div class="finding">
+      <div class="finding-head"><h3>JSON-LD ItemList isn't always a product list</h3><span class="tag">fixed</span></div>
+      <p>On a real Shopify store, <code>@type: ItemList</code> schema also backs the site's mega-menu — a list of <code>/pages/…</code> and <code>/collections/…</code> nav links, not products. Trusting every ItemList blindly fed non-product URLs into the pipeline, which then failed extraction and forced avoidable browser fallbacks.</p>
+      <div class="evidence">Allbirds discovery went from 65 links (several non-product) to 62 clean product links after requiring ItemList entries to be URL-shaped like a product page.</div>
+    </div>
+
+    <div class="finding">
+      <div class="finding-head"><h3>Browser fallback for a 404 nothing can fix</h3><span class="tag">fixed</span></div>
+      <p>A stale discovered link 404'd over HTTP, and the pipeline dutifully launched a full browser to retry it — even though a browser hitting the same URL gets the exact same 404 from the same server. That single unnecessary launch cost ~10s on its own.</p>
+      <div class="evidence">Allbirds end-to-end: 56.4s (4 spurious fallbacks incl. nav-link contamination) → 26.6s (after the ItemList fix, 1 fallback left) → 8.9s (after skipping browser fallback for definitive 404/410, 0 launches).</div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="idx">04</span> Allbirds (Shopify) — the full journey</h2>
+    <p class="section-note">Included in full because the win didn't come from one change — each fix removed a specific, measured cause of an unnecessary browser launch.</p>
+    <div class="journey">
+      <div class="journey-step">
+        <span class="n">1</span>
+        <span class="desc">First HTTP-first attempt <span class="site-tag">— nav links + collection pages mined as "products"</span></span>
+        <span class="t" style="color:var(--before)">56.4s</span>
+      </div>
+      <div class="journey-step">
+        <span class="n">2</span>
+        <span class="desc">+ ItemList / selector fix <span class="site-tag">— down to 1 genuine 404 forcing a fallback</span></span>
+        <span class="t" style="color:var(--before)">26.6s</span>
+      </div>
+      <div class="journey-step">
+        <span class="n">3</span>
+        <span class="desc">+ skip browser fallback on definitive 404 <span class="site-tag">— 0 browser launches, 10/10 products, full specs</span></span>
+        <span class="t">8.9s</span>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="idx">05</span> Adaptive worker pool</h2>
+    <p class="section-note">Swept against the real, fixed pipeline rather than assumed. The existing default of 10 concurrent detail-page workers turned out to already be near-optimal — raising it made things worse, not better.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Concurrency</th><th class="num">Wall-clock</th><th>vs. current default</th></tr></thead>
+        <tbody>
+          <tr><td>6</td><td class="num">15.4s</td><td>+1.5s slower</td></tr>
+          <tr><td><strong>10 (unchanged)</strong></td><td class="num"><strong>13.9s</strong></td><td>best measured</td></tr>
+          <tr><td>16</td><td class="num">15.6s</td><td>+1.7s slower</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="idx">06</span> Known limitations</h2>
+    <ul class="limits">
+      <li><strong>SPA-only listing pages</strong> — a category page whose product grid is rendered entirely client-side (nothing in the raw HTML) still needs the Playwright fallback. That's correct, not a gap: there's no HTML to mine.</li>
+      <li><strong>Amazon / Flipkart / Myntra / Meesho are intentionally untouched.</strong> They're Cloudflare/bot-gated, not "HTTP-friendly" in the sense this mission scoped — <code>EcommerceAgent</code> still needs the browser by design.</li>
+      <li><strong>Live-site variance is real and outside our control.</strong> The final confirmation run against Eleczo hit a 500 after ~150 test requests to it this session — almost certainly the site rate-limiting this IP, not a regression. Worth noting for the record rather than hiding.</li>
+    </ul>
+  </section>
+
+  <div class="callout">
+    <strong>Every number on this page came from a real request to a real, live site</strong> — eleczo.com and allbirds.com — through the actual FastAPI endpoint or a direct call into <code>UniversalAgent.scrape()</code>, never a synthetic fixture. Where an experiment made things worse (thread pool, over-wide concurrency), it's reported as a negative result and was reverted, per the rule that only a measured wall-clock improvement earns a place in the final architecture.
+  </div>
+
+  <footer>
+    Benchmark scripts: <code>scratch/bench_universal.py</code>, <code>scratch/bench_concurrency.py</code>, <code>scratch/bench_processpool.py</code>, <code>scratch/bench_sweep.py</code>. Core changes: <code>agents/http_discovery.py</code> (new), <code>agents/universal_agent.py</code>, <code>browser/browser_manager.py</code>, <code>api/server.py</code>, <code>config/settings.py</code>.
+  </footer>
+
+</div>

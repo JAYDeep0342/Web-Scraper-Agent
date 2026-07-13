@@ -1,0 +1,101 @@
+17:25:33 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/search?q=running+shoes+men "HTTP/1.1 200 OK"
+17:25:35 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/bruton-ring-854-eva-light-weight-walking-gym-sports-running-shoes-men/p/itm4647369d1241b?pid=SHOHBFDUVDHBZNYP "HTTP/1.1 200 OK"
+17:25:35 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/zorlex-men-s-latest-stylish-high-top-running-sneaker-sports-shoes-tops-men/p/itmee8ffab35737b?pid=SHOHZ9FZRXSDGRNV "HTTP/1.1 200 OK"
+17:25:35 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/asics-gel-excite-10-outdoors-men/p/itmb781d0833659f?pid=SHOHBZGRHVJQN7V3 "HTTP/1.1 200 OK"
+17:25:35 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/bruton-lite-sports-shoes-running-men/p/itm223d4d611fb99?pid=SHOGPRSVSAVXK6HH "HTTP/1.1 200 OK"
+17:25:35 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/clymb-cosko-lace-up-walking-outdoor-waterproof-running-shoes-men/p/itm176072e4a38bd?pid=SHOGNZFVJPGQMCHZ "HTTP/1.1 200 OK"
+17:25:35 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/clymb-es-21-hockey-walking-outdoor-gym-traning-running-shoes-men/p/itmc8c6664334d1c?pid=SHOGRKEFEKCCZNUH "HTTP/1.1 200 OK"
+17:25:36 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/campus-hurricane-sneakers-men/p/itm2f045a1c43285?pid=SHOG6BNGY86RXJAW "HTTP/1.1 200 OK"
+17:25:36 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/tyka-speed-550-rubber-stud-cricket-shoes-men-outdoors/p/itm2bbf2d4127c07?pid=SHOHZAWJHTXEW6CQ "HTTP/1.1 200 OK"
+17:25:36 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/jootiyapa-trending-sports-shoes-men/p/itm7f382fba3aca4?pid=SHOHNWXMN6EDD9GQ "HTTP/1.1 200 OK"
+17:25:36 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/joota-vala-sports-casual-shoes-men-black-casuals/p/itmdf6c147383456?pid=SHOHNNUUGGH8ZSZC "HTTP/1.1 200 OK"
+17:25:38 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/clymb-satas-wht-sky-walking-outdoor-gym-traning-outdoors-men/p/itma664087cb381b?pid=SHOH3FG4Z9EQWKNQ "HTTP/1.1 200 OK"
+17:25:38 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/jqr-east-plus-running-shoes-men/p/itmcd9bd3048eed5?pid=SHOGHZGWSB5PSJRD "HTTP/1.1 200 OK"
+17:25:38 | INFO    | httpx | HTTP Request: GET https://www.flipkart.com/campus-vibgyor-walking-shoes-men/p/itmb3d46da612d81?pid=SHOG4TKZGYMXYSNP "HTTP/1.1 200 OK"
+[pool pre-warmed in 2456.3 ms — simulating a long-running server that already paid this cost at startup]
+
+===== BENCHMARK: FLIPKART-RUN-2 =====
+url=https://www.flipkart.com/search?q=running+shoes+men limit=10
+products_returned=10
+wall_clock_ms=8007.9  (8.01s)
+  browser_concurrency_limit = 3
+  browser_navigations_avoided = 13
+  detail_phase_ms = 8006.9
+  discovered_count = 13
+  discovery_ms = 2906.1
+  discovery_strategy:jsonld_itemlist = 1
+  extracted_count = 10
+  http_attempts = 14
+  http_core_success = 13
+  http_discovery_used = 1
+  http_fetch_ms = 19558.5
+  http_successes = 14
+  parse_ms = 17136.4
+  products_per_sec = 1.25
+  queued_count = 13
+  request_total_ms = 8008.0
+  seed_fetch_ms = 1689.5
+  success_rate_pct = 76.9
+  system = {'cpu_percent': 95.9, 'cpu_count': 4, 'ram_available_mb': 1700.1, 'ram_percent_used': 89.5}
+  time_to_first_result_ms = 4538.0
+  time_to_last_result_ms = 6564.2
+data_quality: specs=0/10 images=10/10 price=10/10 docs=0/10
+  sample: 'BRUTON Ring-854 |EVA light Weight |Walking & Gym Sports | Running Shoes For Men' price='INR 391' specs=0 imgs=5
+  sample: "ZORLEX Men's Latest Stylish High Top Running Sneaker Sports Shoes High Tops For Men" price='INR 442' specs=0 imgs=4
+  sample: 'Asics GEL-EXCITE 10 Outdoors For Men' price='INR 3328' specs=0 imgs=5
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x0000020993F25360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x0000020993F25360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x0000020993F25360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x0000020993F25360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x0000020993F25360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x0000020993F25360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x0000020993F25360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x0000020993F25360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed

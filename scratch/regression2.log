@@ -1,0 +1,112 @@
+14:37:51 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/collections/mens "HTTP/1.1 200 OK"
+14:37:56 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-runner-nz-slip-on-mushroom "HTTP/1.1 200 OK"
+14:37:56 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-cruiser-medium-grey "HTTP/1.1 200 OK"
+14:37:56 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/womens-varsity-cruiser-mushroom "HTTP/1.1 404 Not Found"
+14:37:56 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-varsity-mushroom "HTTP/1.1 200 OK"
+14:37:56 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-dasher-nz-natural-black-blizzard "HTTP/1.1 200 OK"
+14:37:56 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/womens-cruiser-canvas-port "HTTP/1.1 200 OK"
+14:37:56 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-tree-runner-nz-natural-white "HTTP/1.1 200 OK"
+14:37:56 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-tree-runner-nz-medium-grey "HTTP/1.1 200 OK"
+14:37:56 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-tree-runner-nz-ochre "HTTP/1.1 200 OK"
+14:37:56 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/womens-tree-runner-nz-medium-grey "HTTP/1.1 200 OK"
+14:37:56 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-tree-runner-nz-blizzard-verdant-green "HTTP/1.1 200 OK"
+14:37:58 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-tree-runner-nz-mushroom "HTTP/1.1 200 OK"
+14:37:59 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-dasher-nz-relay-natural-black-blizzard "HTTP/1.1 200 OK"
+[pool pre-warmed in 2737.2 ms — simulating a long-running server that already paid this cost at startup]
+
+===== BENCHMARK: REGRESSION-CHECK-ALLBIRDS =====
+url=https://www.allbirds.com/collections/mens limit=10
+products_returned=10
+wall_clock_ms=14159.6  (14.16s)
+  browser_fallback_skipped_definitive = 1
+  browser_navigations_avoided = 12
+  detail_phase_ms = 14159.6
+  discovered_count = 13
+  discovery_ms = 6126.2
+  discovery_strategy:platform_html = 1
+  extracted_count = 10
+  http_attempts = 14
+  http_core_success = 12
+  http_discovery_used = 1
+  http_failures = 1
+  http_fetch_ms = 11927.5
+  http_successes = 13
+  parse_ms = 46496.3
+  queued_count = 13
+  request_total_ms = 14159.7
+  seed_fetch_ms = 1815.2
+  time_to_first_result_ms = 8777.4
+data_quality: specs=0/10 images=10/10 price=10/10 docs=0/10
+  sample: "Men's Runner NZ Slip On" price='USD 105' specs=0 imgs=4
+  sample: "Men's Cruiser" price='USD 105' specs=0 imgs=4
+  sample: "Men's Dasher NZ" price='USD 140' specs=0 imgs=4
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000001D4F6DD5360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000001D4F6DD5360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000001D4F6DD5360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000001D4F6DD5360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000001D4F6DD5360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000001D4F6DD5360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000001D4F6DD5360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000001D4F6DD5360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000001D4F6DD5360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000001D4F6DD5360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed

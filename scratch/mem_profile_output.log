@@ -1,0 +1,43 @@
+products=10
+current_traced_mb=4.59  peak_traced_mb=29.46
+
+=== TOP 20 ALLOCATIONS BY SIZE (in-process only — process-pool workers are separate interpreters) ===
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_models.py:649: size=11.1 MiB (+11.1 MiB), count=14 (+14), average=809 KiB
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\multiprocessing\reduction.py:51: size=6244 KiB (+6244 KiB), count=14 (+14), average=446 KiB
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_models.py:979: size=5668 KiB (+5668 KiB), count=21 (+21), average=270 KiB
+<frozen importlib._bootstrap_external>:672: size=1437 KiB (+1437 KiB), count=15340 (+15340), average=96 B
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\abc.py:106: size=136 KiB (+136 KiB), count=627 (+627), average=222 B
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\hpack\huffman_table.py:124: size=85.3 KiB (+85.3 KiB), count=165 (+165), average=530 B
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\dataclasses.py:434: size=83.2 KiB (+83.2 KiB), count=1012 (+1012), average=84 B
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py:187: size=64.1 KiB (+64.1 KiB), count=2 (+2), average=32.0 KiB
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\multiprocessing\connection.py:256: size=53.7 KiB (+53.7 KiB), count=734 (+734), average=75 B
+<frozen importlib._bootstrap_external>:123: size=35.1 KiB (+35.1 KiB), count=234 (+234), average=154 B
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\hpack\huffman_table.py:133: size=32.3 KiB (+32.3 KiB), count=2 (+2), average=16.1 KiB
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\abc.py:107: size=28.1 KiB (+28.1 KiB), count=146 (+146), average=197 B
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_models.py:162: size=25.5 KiB (+25.5 KiB), count=462 (+462), average=56 B
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\h11\_util.py:116: size=23.1 KiB (+23.1 KiB), count=108 (+108), average=219 B
+<string>:2: size=21.8 KiB (+21.8 KiB), count=191 (+191), average=117 B
+<frozen importlib._bootstrap_external>:147: size=21.0 KiB (+21.0 KiB), count=127 (+127), average=169 B
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\dataclasses.py:435: size=20.5 KiB (+20.5 KiB), count=173 (+173), average=121 B
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\typing.py:971: size=19.2 KiB (+19.2 KiB), count=270 (+270), average=73 B
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\typing.py:306: size=18.9 KiB (+18.9 KiB), count=65 (+65), average=297 B
+<frozen importlib._bootstrap_external>:1607: size=18.8 KiB (+18.8 KiB), count=176 (+176), average=109 B
+
+=== TOP 10 BY LINE, WITH TRACEBACK ===
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_models.py:649: size=11.1 MiB, count=14, average=809 KiB
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\multiprocessing\reduction.py:51: size=6244 KiB, count=14, average=446 KiB
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\httpx\_models.py:979: size=5668 KiB, count=21, average=270 KiB
+<frozen importlib._bootstrap_external>:672: size=1437 KiB, count=15340, average=96 B
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\abc.py:106: size=136 KiB, count=627, average=222 B
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\site-packages\hpack\huffman_table.py:124: size=85.3 KiB, count=165, average=530 B
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\dataclasses.py:434: size=83.2 KiB, count=1012, average=84 B
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py:187: size=64.1 KiB, count=2, average=32.0 KiB
+C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\multiprocessing\connection.py:256: size=53.7 KiB, count=734, average=75 B
+<frozen importlib._bootstrap_external>:123: size=35.1 KiB, count=234, average=154 B
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x0000018ECFDBD5A0>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed

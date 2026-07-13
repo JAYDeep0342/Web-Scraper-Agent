@@ -1,0 +1,18 @@
+INFO:     Started server process [22684]
+INFO:     Waiting for application startup.
+2026-07-13 15:36:23 | INFO    | scraper-api | [STARTUP] Parse process pool warmed
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:58954 - "GET /health HTTP/1.1" 200 OK
+2026-07-13 15:36:39 | INFO    | universal-api | [SCRAPE] Request received for: https://havells.com/switches/modular-range.html (limit=10)
+2026-07-13 15:36:40 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range.html "HTTP/2 200 OK"
+2026-07-13 15:36:40 | ERROR   | universal-api | [SCRAPE] Error scraping https://havells.com/switches/modular-range.html: 'FetchResult' object has no attribute 'ok'
+Traceback (most recent call last):
+  File "C:\Users\jayde\OneDrive\Desktop\Map-scraper-agent-22c1891723eb397091ae85a7f623958aadbb8af8\api\routers\universal.py", line 35, in scrape_universal
+    platform, site_type, raw_data = await classify_and_dispatch(manager, req.url, req.limit)
+  File "C:\Users\jayde\OneDrive\Desktop\Map-scraper-agent-22c1891723eb397091ae85a7f623958aadbb8af8\api\dispatch.py", line 48, in classify_and_dispatch
+    data = await agent.scrape(url, limit=limit)
+  File "C:\Users\jayde\OneDrive\Desktop\Map-scraper-agent-22c1891723eb397091ae85a7f623958aadbb8af8\agents\universal_agent.py", line 250, in scrape
+    if seed_fr.ok:
+AttributeError: 'FetchResult' object has no attribute 'ok'
+INFO:     127.0.0.1:57254 - "POST /scrape/universal HTTP/1.1" 500 Internal Server Error

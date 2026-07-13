@@ -1,0 +1,68 @@
+17:56:20 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/shop-by-category/modular-switches-and-sockets.html "HTTP/2 200 OK"
+17:56:27 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/entice-switch-10a-1-way-1m-cha-grey.html "HTTP/2 202 Accepted"
+17:56:31 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/entice-3-pin-socket-6a-with-isi-cha-grey.html "HTTP/2 202 Accepted"
+17:56:31 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/engem-socket-6a-16a-combined-with-isi-2m-white.html "HTTP/2 202 Accepted"
+17:56:34 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/engem-3-pin-socket-6a-with-isi-white.html "HTTP/2 202 Accepted"
+17:56:34 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/engem-3-pin-socket-6a-with-isi-stone-grey-cb93602cs06.html "HTTP/2 202 Accepted"
+17:56:34 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/engem-switch-1-way-6a-1m-white.html "HTTP/2 202 Accepted"
+17:56:34 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/entice-switch-10a-2-way-1m-cha-grey.html "HTTP/2 202 Accepted"
+17:56:35 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/engem-switch-1-way-6a-1m-stone-grey-cb93101ss06.html "HTTP/2 202 Accepted"
+17:56:35 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/engem-blank-off-unit-1m-white.html "HTTP/2 202 Accepted"
+17:56:35 | INFO    | httpx | HTTP Request: GET https://smartshop.lk-ea.com/entice-switch-10-a-1-way-1m-white.html "HTTP/2 202 Accepted"
+17:56:51 | WARNING | b2b-agent | [B2B-PRODUCT-GOTO] Failed to navigate to https://smartshop.lk-ea.com/engem-fan-regulator-5-step-2m-white.html: Page.goto: net::ERR_ABORTED at https://smartshop.lk-ea.com/engem-fan-regulator-5-step-2m-white.html
+Call log:
+navigating to "https://smartshop.lk-ea.com/engem-fan-regulator-5-step-2m-white.html", waiting until "domcontentloaded"
+
+17:56:56 | WARNING | b2b-agent | [UNIVERSAL] Per-product deadline (12s) exceeded, skipping: https://smartshop.lk-ea.com/entice-3-pin-socket-6a-with-isi-cha-grey.html
+17:57:01 | WARNING | b2b-agent | [UNIVERSAL] Per-product deadline (12s) exceeded, skipping: https://smartshop.lk-ea.com/entice-1-2-module-grid-frame.html
+[pool pre-warmed in 5883.8 ms — simulating a long-running server that already paid this cost at startup]
+
+===== BENCHMARK: SMARTSHOP-RETRY-FIX-2 =====
+url=https://smartshop.lk-ea.com/shop-by-category/modular-switches-and-sockets.html limit=10
+products_returned=8
+wall_clock_ms=68754.2  (68.75s)
+  browser_concurrency_limit = 3
+  browser_deadline_exceeded = 2
+  browser_fallback_reason:challenge:soft_block = 10
+  browser_fallback_reason:learned_always_needs_browser = 3
+  browser_fallbacks = 13
+  browser_launch_ms = 11127.2
+  browser_launches = 1
+  browser_navigations = 13
+  challenge_type:soft_block = 10
+  contexts_created = 1
+  detail_phase_ms = 68616.1
+  discovered_count = 13
+  discovery_ms = 8948.6
+  discovery_strategy:platform_html = 1
+  extracted_count = 8
+  http_attempts = 11
+  http_detail_skipped_learned = 3
+  http_discovery_used = 1
+  http_failures = 10
+  http_fetch_ms = 70941.3
+  http_successes = 1
+  navigation_race_retried = 1
+  pages_acquired_from_pool = 8
+  pages_created = 5
+  products_per_sec = 0.11
+  proxy_decision:circuit_open_skip_domain = 5
+  proxy_decision:no_proxy_available = 5
+  queued_count = 13
+  request_total_ms = 73091.0
+  seed_fetch_ms = 2737.5
+  success_rate_pct = 61.5
+  system = {'cpu_percent': 100.0, 'cpu_count': 4, 'ram_available_mb': 1356.1, 'ram_percent_used': 91.7}
+  time_to_first_result_ms = 45792.6
+  time_to_last_result_ms = 68616.5
+data_quality: specs=8/8 images=6/8 price=8/8 docs=8/8
+  sample: 'Lauritz Knudsen enGem Switch, 6AX | 2-Way | 1 Module| ISI Certified | Reliable &amp; smooth switching operation | White Color' price='₹201.00' specs=7 imgs=1
+  sample: 'Lauritz Knudsen enGem Switch, 6AX | 1-Way | 1 Module | ISI Certified | Reliable &amp; smooth switching operation | Stone Grey Color' price='₹97.00' specs=8 imgs=1
+  sample: 'Lauritz Knudsen entice Switch, 10AX | 2-Way | 1 Module | ISI Certified (Charcoal Grey)' price='₹428.00' specs=7 imgs=0
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000001ABB9305360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed

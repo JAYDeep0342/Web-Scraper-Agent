@@ -1,0 +1,63 @@
+17:46:35 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/power-tools-641/angle-grinders-889 "HTTP/2 200 OK"
+17:46:40 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/faq "HTTP/2 200 OK"
+17:46:40 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/angle-grinders-pinaka-FAM213152 "HTTP/2 200 OK"
+17:46:40 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/angle-grinders-metabo-FAM145712 "HTTP/2 200 OK"
+17:46:40 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/angle-grinders-ingco-FAM130943 "HTTP/2 200 OK"
+17:46:40 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/angle-grinders-hpt-POW.ANG.47504920 "HTTP/2 200 OK"
+17:46:40 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/angle-grinders-akari-FAM122300 "HTTP/2 200 OK"
+17:46:42 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/angle-grinders-stanley-FAM119892 "HTTP/2 200 OK"
+17:46:43 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/angle-grinders-cumi-FAM189763 "HTTP/2 200 OK"
+17:46:43 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/offers "HTTP/2 200 OK"
+17:46:43 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/offers/b2b-consumables-best-deals "HTTP/2 200 OK"
+17:46:45 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/angle-grinders-ralli-wolf-PO.GR.485471 "HTTP/2 200 OK"
+17:46:46 | INFO    | httpx | HTTP Request: GET https://www.industrybuying.com/angle-grinders-progen-POW.ANG.21210453 "HTTP/2 200 OK"
+[pool pre-warmed in 2085.2 ms — simulating a long-running server that already paid this cost at startup]
+
+===== BENCHMARK: IB-LEAF-CATEGORY =====
+url=https://www.industrybuying.com/power-tools-641/angle-grinders-889 limit=10
+products_returned=8
+wall_clock_ms=37772.8  (37.77s)
+  browser_concurrency_limit = 3
+  browser_fallback_reason:insufficient_core_fields = 7
+  browser_fallback_reason:learned_always_needs_browser = 1
+  browser_fallbacks = 8
+  browser_launch_ms = 4359.1
+  browser_launches = 1
+  browser_navigations = 8
+  browser_navigations_avoided = 5
+  category_pages_rejected = 5
+  contexts_created = 1
+  detail_phase_ms = 36675.1
+  discovered_count = 13
+  discovery_ms = 6103.0
+  discovery_strategy:generic_html = 1
+  extracted_count = 8
+  http_attempts = 13
+  http_detail_skipped_learned = 1
+  http_discovery_used = 1
+  http_fetch_ms = 18207.1
+  http_rich_success = 5
+  http_successes = 13
+  invalid_page_count = 5
+  pages_acquired_from_pool = 5
+  pages_created = 3
+  parse_ms = 22552.6
+  products_per_sec = 0.2
+  queued_count = 13
+  request_total_ms = 40106.3
+  seed_fetch_ms = 1547.1
+  success_rate_pct = 61.5
+  system = {'cpu_percent': 99.3, 'cpu_count': 4, 'ram_available_mb': 1604.2, 'ram_percent_used': 90.1}
+  time_to_first_result_ms = 9049.6
+  time_to_last_result_ms = 28497.6
+data_quality: specs=6/8 images=8/8 price=8/8 docs=0/8
+  sample: 'HPT 801 1050 W 100 mm Angle Grinder' price='INR 2241' specs=21 imgs=1
+  sample: 'Sillverton 65 GSM A4 Copier Paper (Pack of 10 Ream)' price='INR 1847' specs=17 imgs=1
+  sample: 'Fulcrum 10mm Long T-Socket Spanner Mirror Finish with Comfortable Moulded Handle' price='INR 79' specs=13 imgs=1
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x0000029E63A95360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed

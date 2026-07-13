@@ -1,0 +1,40 @@
+INFO:     Started server process [35912]
+INFO:     Waiting for application startup.
+2026-07-13 13:00:29 | INFO    | scraper-api | [STARTUP] Parse process pool warmed
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:62029 - "GET /health HTTP/1.1" 200 OK
+2026-07-13 13:00:37 | INFO    | scrape-api | [SCRAPE] Request received for: https://www.allbirds.com/collections/mens-shoes (limit=10)
+2026-07-13 13:00:37 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/collections/mens-shoes "HTTP/1.1 301 Moved Permanently"
+2026-07-13 13:00:37 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/collections/mens "HTTP/1.1 200 OK"
+2026-07-13 13:00:39 | INFO    | b2b-agent | [UNIVERSAL-HTTP] platform=shopify found 62 links on seed page (no browser opened)
+2026-07-13 13:00:39 | INFO    | b2b-agent | [UNIVERSAL] Discovered 13 candidate links (limit=10, http_first=True). Draining extraction queue...
+2026-07-13 13:00:39 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-runner-nz-slip-on-mushroom "HTTP/1.1 200 OK"
+2026-07-13 13:00:39 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-cruiser-medium-grey "HTTP/1.1 200 OK"
+2026-07-13 13:00:39 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/womens-tree-runner-nz-medium-grey "HTTP/1.1 200 OK"
+2026-07-13 13:00:39 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-varsity-mushroom "HTTP/1.1 200 OK"
+2026-07-13 13:00:40 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-tree-runner-nz-ochre "HTTP/1.1 200 OK"
+2026-07-13 13:00:40 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/womens-cruiser-canvas-port "HTTP/1.1 200 OK"
+2026-07-13 13:00:40 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-tree-runner-nz-medium-grey "HTTP/1.1 200 OK"
+2026-07-13 13:00:40 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/womens-varsity-cruiser-mushroom "HTTP/1.1 404 Not Found"
+2026-07-13 13:00:40 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-tree-runner-nz-natural-white "HTTP/1.1 200 OK"
+2026-07-13 13:00:40 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-dasher-nz-natural-black-blizzard "HTTP/1.1 200 OK"
+2026-07-13 13:00:40 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.allbirds.com/products/womens-varsity-cruiser-mushroom (reason=http_404)
+2026-07-13 13:00:45 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-runner-nz-slip-on-mushroom
+2026-07-13 13:00:45 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-cruiser-medium-grey
+2026-07-13 13:00:45 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/womens-tree-runner-nz-medium-grey
+2026-07-13 13:00:46 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-tree-runner-nz-medium-grey
+2026-07-13 13:00:46 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-varsity-mushroom
+2026-07-13 13:00:46 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/womens-cruiser-canvas-port
+2026-07-13 13:00:48 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-tree-runner-nz-ochre
+2026-07-13 13:00:48 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-tree-runner-nz-mushroom "HTTP/1.1 200 OK"
+2026-07-13 13:00:48 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-dasher-nz-relay-natural-black-blizzard "HTTP/1.1 200 OK"
+2026-07-13 13:00:48 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-tree-runner-nz-natural-white
+2026-07-13 13:00:48 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-dasher-nz-natural-black-blizzard
+2026-07-13 13:00:49 | INFO    | httpx | HTTP Request: GET https://www.allbirds.com/products/mens-tree-runner-nz-blizzard-verdant-green "HTTP/1.1 200 OK"
+2026-07-13 13:00:51 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-dasher-nz-relay-natural-black-blizzard
+2026-07-13 13:00:52 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-tree-runner-nz-mushroom
+2026-07-13 13:00:53 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Sufficient via HTTP: https://www.allbirds.com/products/mens-tree-runner-nz-blizzard-verdant-green
+2026-07-13 13:01:03 | INFO    | scrape-api | [SCRAPE] Done in 26.34s for https://www.allbirds.com/collections/mens-shoes (10 items, platform=b2b, site_type=generic_listing)
+2026-07-13 13:01:03 | INFO    | metrics | [METRICS] https://www.allbirds.com/collections/mens-shoes {'request_total_ms': 26339.4, 'seed_fetch_ms': 942.2, 'discovery_ms': 2357.6, 'http_fetch_ms': 28107.4, 'parse_ms': 59867.9, 'time_to_first_result_ms': 8339.8, 'browser_launch_ms': 10152.9, 'detail_phase_ms': 25583.6, 'http_attempts': 14, 'http_successes': 13, 'http_discovery_used': 1, 'queued_count': 13, 'discovered_count': 13, 'http_failures': 1, 'browser_fallbacks': 1, 'browser_fallback_reason:http_404': 1, 'browser_navigations_avoided': 12, 'http_core_success': 12, 'browser_launches': 1, 'contexts_created': 1, 'pages_created': 1, 'browser_navigations': 1, 'extracted_count': 10, 'valid_count': 10, 'images_found': 40, 'pdfs_found': 0}
+INFO:     127.0.0.1:56877 - "POST /scrape HTTP/1.1" 200 OK

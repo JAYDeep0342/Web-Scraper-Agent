@@ -1,0 +1,67 @@
+17:44:03 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/best-sellers.html "HTTP/2 200 OK"
+17:44:05 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/best-sellers.html?p=2 "HTTP/2 200 OK"
+17:44:05 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/16a-2-way-sw-pg1mod-size.html "HTTP/2 200 OK"
+17:44:05 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/10a-1-way-switch-with-indicator-lamp-pg.html "HTTP/2 200 OK"
+17:44:05 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/16a-1-way-switch-2m.html "HTTP/2 200 OK"
+17:44:06 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/10a-bell-push-switch-with-indicator-pg.html "HTTP/2 200 OK"
+17:44:06 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/10a-bell-push-switch-with-indicator-2m.html "HTTP/2 200 OK"
+17:44:06 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/10a-bell-push-switch-2m-pg.html "HTTP/2 200 OK"
+17:44:06 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/10a-bell-switch-with-indicator-2m-pg.html "HTTP/2 200 OK"
+17:44:06 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/10a-bell-push-switch-with-indicator-white.html "HTTP/2 200 OK"
+17:44:06 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/10a-bell-push-switch-240-v-1-module-pg.html "HTTP/2 200 OK"
+17:44:06 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/10a-bell-push-switch-2m-white.html "HTTP/2 200 OK"
+17:44:08 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/10a-bell-push-switch-white.html "HTTP/2 200 OK"
+17:44:09 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/10a-1-way-switch-with-indicator-lamp.html "HTTP/2 200 OK"
+17:44:09 | INFO    | httpx | HTTP Request: GET https://eshop.se.com/in/16a-2-way-switch-white-1-module-size.html "HTTP/2 202 Accepted"
+17:44:27 | ERROR   | b2b-agent | [UNIVERSAL] Error on https://eshop.se.com/in/16a-2-way-switch-white-1-module-size.html: Page.evaluate: TypeError: Cannot read properties of null (reading 'innerText')
+    at eval (eval at evaluate (:226:30), <anonymous>:428:54)
+    at UtilityScript.evaluate (<anonymous>:233:19)
+    at UtilityScript.<anonymous> (<anonymous>:1:44)
+[pool pre-warmed in 3792.9 ms — simulating a long-running server that already paid this cost at startup]
+
+===== BENCHMARK: ESHOP-BESTSELLERS =====
+url=https://eshop.se.com/in/best-sellers.html limit=10
+products_returned=10
+wall_clock_ms=24661.8  (24.66s)
+  browser_concurrency_limit = 3
+  browser_fallback_reason:challenge:soft_block = 1
+  browser_fallbacks = 1
+  browser_launch_ms = 6654.1
+  browser_launches = 1
+  browser_navigations = 1
+  browser_navigations_avoided = 12
+  challenge_type:soft_block = 1
+  contexts_created = 1
+  detail_phase_ms = 24630.2
+  discovered_count = 13
+  discovery_ms = 6717.9
+  discovery_strategy:platform_html = 1
+  extracted_count = 10
+  http_attempts = 15
+  http_discovery_used = 1
+  http_failures = 1
+  http_fetch_ms = 13951.9
+  http_rich_success = 12
+  http_successes = 14
+  pages_created = 1
+  parse_ms = 64237.4
+  products_per_sec = 0.4
+  proxy_decision:no_proxy_available = 1
+  queued_count = 13
+  request_total_ms = 24964.5
+  seed_fetch_ms = 834.7
+  success_rate_pct = 76.9
+  system = {'cpu_percent': 92.2, 'cpu_count': 4, 'ram_available_mb': 1901.5, 'ram_percent_used': 88.3}
+  time_to_first_result_ms = 5901.8
+  time_to_last_result_ms = 11427.3
+data_quality: specs=0/10 images=10/10 price=10/10 docs=10/10
+  sample: '16A 2 way SW PG1mod size' price='INR 222.22' specs=0 imgs=1
+  sample: '16A 1 way Switch (2M)' price='INR 185.32' specs=0 imgs=1
+  sample: '10A 1 way switch with indicator lamp, PG' price='INR 191.47' specs=0 imgs=1
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x0000029643025360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed

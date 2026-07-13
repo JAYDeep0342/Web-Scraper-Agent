@@ -1,0 +1,52 @@
+18:00:36 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range.html "HTTP/2 200 OK"
+18:00:38 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-usb-charging-socket-35-w-1c1a-white-acpkgcw001.html "HTTP/2 200 OK"
+18:00:38 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-usb-charging-gan-socket-65-w-2c1a-white-acpkgcw002.html "HTTP/2 200 OK"
+18:00:38 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-2-m-dimmer-1000-w-grey-atadexg102.html "HTTP/2 200 OK"
+18:00:38 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-2-m-dimmer-1000-w-black-atadexb102.html "HTTP/2 200 OK"
+18:00:38 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-2-m-dimmer-1000-w-white-atadexw102.html "HTTP/2 200 OK"
+18:00:38 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-3-m-foot-light-grey-ataplcg003.html "HTTP/2 200 OK"
+18:00:38 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-3-m-foot-light-black-ataplcb003.html "HTTP/2 200 OK"
+18:00:38 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-3-m-foot-light-white-atalcw003.html "HTTP/2 200 OK"
+18:00:38 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-2-m-fan-regulator-8-step-grey-atarfhg008.html "HTTP/2 200 OK"
+18:00:38 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-2-m-fan-regulator-8-step-black-atarfhb008.html "HTTP/2 200 OK"
+18:00:39 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-2-m-fan-regulator-8-step-white-atarfhw008.html "HTTP/2 200 OK"
+18:00:39 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-6-a16-a-3-pin-shutter-socket-black-atakswb163.html "HTTP/2 200 OK"
+18:00:39 | INFO    | httpx | HTTP Request: GET https://havells.com/switches/modular-range/apogee-6-a16-a-3-pin-shutter-socket-white-ataksww163.html "HTTP/2 200 OK"
+[pool pre-warmed in 2833.8 ms — simulating a long-running server that already paid this cost at startup]
+
+===== BENCHMARK: REGRESSION-CHECK-HAVELLS =====
+url=https://havells.com/switches/modular-range.html limit=10
+products_returned=10
+wall_clock_ms=6273.5  (6.27s)
+  browser_concurrency_limit = 3
+  browser_navigations_avoided = 13
+  detail_phase_ms = 6272.9
+  discovered_count = 13
+  discovery_ms = 1794.3
+  discovery_strategy:platform_html = 1
+  extracted_count = 10
+  http_attempts = 14
+  http_discovery_used = 1
+  http_fetch_ms = 6495.8
+  http_rich_success = 13
+  http_successes = 14
+  parse_ms = 26798.6
+  products_per_sec = 1.59
+  queued_count = 13
+  request_total_ms = 6273.6
+  seed_fetch_ms = 810.5
+  success_rate_pct = 76.9
+  system = {'cpu_percent': 100.0, 'cpu_count': 4, 'ram_available_mb': 1494.2, 'ram_percent_used': 90.8}
+  time_to_first_result_ms = 3297.4
+  time_to_last_result_ms = 5628.1
+data_quality: specs=10/10 images=10/10 price=10/10 docs=10/10
+  sample: 'Apogee USB Charging Socket 35 W 1C1A White' price='₹2.00' specs=14 imgs=1
+  sample: 'Apogee USB Charging GAN Socket 65 W 2C1A White' price='₹4.00' specs=14 imgs=1
+  sample: 'Apogee 2 M Dimmer 1000 W Grey' price='₹1.00' specs=17 imgs=1
+Exception ignored in: <function _ProactorBasePipeTransport.__del__ at 0x000002639D485360>
+Traceback (most recent call last):
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 116, in __del__
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 108, in close
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 745, in call_soon
+  File "C:\Users\jayde\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 510, in _check_closed
+RuntimeError: Event loop is closed

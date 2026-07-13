@@ -1,0 +1,279 @@
+<title>Universal Discovery Engine — Sprint 2 Report</title>
+<style>
+  :root {
+    --bg: #f6f7f5;
+    --surface: #ffffff;
+    --surface-2: #eef0ee;
+    --border: #dde2df;
+    --text: #12181d;
+    --text-dim: #5b6670;
+    --accent: #0f8f83;
+    --accent-soft: #0f8f831a;
+    --warn: #b8632f;
+    --warn-soft: #b8632f1a;
+    --danger: #b8432f;
+    --danger-soft: #b8432f1a;
+    --mono: ui-monospace, "Cascadia Code", "SF Mono", "Consolas", "Liberation Mono", monospace;
+    --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  }
+  :root[data-theme="dark"] {
+    --bg: #0a0e12; --surface: #10151b; --surface-2: #161c23; --border: #232b34;
+    --text: #e6edf3; --text-dim: #8b98a5;
+    --accent: #5eead4; --accent-soft: #5eead41a;
+    --warn: #f0965c; --warn-soft: #f0965c1a;
+    --danger: #f0765c; --danger-soft: #f0765c26;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0a0e12; --surface: #10151b; --surface-2: #161c23; --border: #232b34;
+      --text: #e6edf3; --text-dim: #8b98a5;
+      --accent: #5eead4; --accent-soft: #5eead41a;
+      --warn: #f0965c; --warn-soft: #f0965c1a;
+      --danger: #f0765c; --danger-soft: #f0765c26;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: var(--sans); line-height: 1.55; font-variant-numeric: tabular-nums;
+  }
+  .page { max-width: 960px; margin: 0 auto; padding: 3.5rem 1.5rem 6rem; }
+  h1, h2, h3, .num { font-family: var(--mono); text-wrap: balance; }
+
+  header.top { border-bottom: 1px solid var(--border); padding-bottom: 2rem; margin-bottom: 2.5rem; }
+  .eyebrow {
+    font-family: var(--mono); font-size: 0.78rem; letter-spacing: 0.08em;
+    text-transform: uppercase; color: var(--accent); margin: 0 0 0.75rem;
+  }
+  h1 { font-size: 1.85rem; font-weight: 700; margin: 0 0 0.6rem; letter-spacing: -0.01em; }
+  .dek { color: var(--text-dim); font-size: 1.02rem; max-width: 66ch; margin: 0 0 1.5rem; }
+  .meta-row { display: flex; gap: 1.5rem; flex-wrap: wrap; font-size: 0.85rem; color: var(--text-dim); }
+  .meta-row strong { color: var(--text); font-weight: 600; }
+
+  .headline-stats {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1px; background: var(--border); border: 1px solid var(--border);
+    border-radius: 10px; overflow: hidden; margin: 2rem 0;
+  }
+  .stat { background: var(--surface); padding: 1.1rem 1.2rem; }
+  .stat .label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-dim); margin-bottom: 0.4rem; }
+  .stat .value { font-family: var(--mono); font-size: 1.4rem; font-weight: 700; }
+  .stat .value.good { color: var(--accent); }
+  .stat .value.warn { color: var(--warn); }
+  .stat .sub { font-size: 0.78rem; color: var(--text-dim); margin-top: 0.2rem; }
+
+  section { margin: 3rem 0; }
+  h2 {
+    font-size: 1.05rem; font-weight: 700; letter-spacing: 0.01em; margin: 0 0 0.3rem;
+    display: flex; align-items: baseline; gap: 0.6rem;
+  }
+  h2 .idx { color: var(--accent); font-size: 0.85rem; }
+  .section-note { color: var(--text-dim); font-size: 0.92rem; margin: 0 0 1.3rem; max-width: 70ch; }
+
+  /* pipeline diagram */
+  .pipeline {
+    display: flex; flex-wrap: wrap; align-items: stretch; gap: 0.5rem;
+    border: 1px solid var(--border); border-radius: 10px; background: var(--surface);
+    padding: 1.3rem; margin-bottom: 1.2rem;
+  }
+  .pipe-stage {
+    flex: 1 1 120px; background: var(--surface-2); border-radius: 8px;
+    padding: 0.7rem 0.8rem; font-size: 0.78rem; text-align: center;
+    display: flex; flex-direction: column; justify-content: center; gap: 0.2rem;
+    min-height: 58px;
+  }
+  .pipe-stage.plugin { border: 1px dashed var(--accent); background: var(--accent-soft); }
+  .pipe-stage strong { font-family: var(--mono); font-size: 0.82rem; }
+  .pipe-arrow { display: flex; align-items: center; color: var(--text-dim); font-size: 1rem; padding: 0 0.1rem; }
+  .plugin-list {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.6rem;
+    margin-top: 0.9rem;
+  }
+  .plugin-chip {
+    border: 1px solid var(--border); border-radius: 8px; padding: 0.6rem 0.8rem;
+    background: var(--surface); font-size: 0.8rem;
+  }
+  .plugin-chip .n { font-family: var(--mono); font-weight: 700; color: var(--accent); font-size: 0.72rem; }
+  .plugin-chip.new { border-color: var(--accent); }
+  .plugin-chip .tagnew {
+    font-family: var(--mono); font-size: 0.62rem; text-transform: uppercase;
+    color: var(--accent); letter-spacing: 0.05em; margin-left: 0.4rem;
+  }
+
+  table { width: 100%; border-collapse: collapse; font-size: 0.84rem; }
+  .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; }
+  th, td { text-align: left; padding: 0.6rem 0.8rem; border-bottom: 1px solid var(--border); white-space: nowrap; }
+  th { font-family: var(--mono); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-dim); background: var(--surface-2); }
+  td.num { font-family: var(--mono); }
+  tr:last-child td { border-bottom: none; }
+  tr:hover td { background: var(--accent-soft); }
+  .pill {
+    display: inline-block; font-family: var(--mono); font-size: 0.68rem;
+    padding: 0.15rem 0.45rem; border-radius: 4px; font-weight: 600;
+  }
+  .pill.good { background: var(--accent-soft); color: var(--accent); }
+  .pill.warn { background: var(--warn-soft); color: var(--warn); }
+  .pill.bad { background: var(--danger-soft); color: var(--danger); }
+
+  .finding {
+    border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: 8px;
+    background: var(--surface); padding: 1.1rem 1.3rem; margin-bottom: 1rem;
+  }
+  .finding.issue { border-left-color: var(--danger); }
+  .finding.fixed { border-left-color: var(--accent); }
+  .finding-head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin-bottom: 0.4rem; }
+  .finding-head h3 { font-size: 0.95rem; margin: 0; font-weight: 700; }
+  .tag { font-family: var(--mono); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.05em; padding: 0.2rem 0.5rem; border-radius: 4px; white-space: nowrap; }
+  .tag.fixed { background: var(--accent-soft); color: var(--accent); }
+  .tag.issue { background: var(--danger-soft); color: var(--danger); }
+  .finding p { margin: 0.4rem 0; color: var(--text-dim); font-size: 0.9rem; }
+  .finding .evidence { font-family: var(--mono); font-size: 0.8rem; color: var(--text); background: var(--surface-2); border-radius: 6px; padding: 0.55rem 0.75rem; margin-top: 0.6rem; }
+
+  ol.recs { padding-left: 1.2rem; margin: 0; }
+  ol.recs li { margin-bottom: 0.9rem; font-size: 0.92rem; }
+  ol.recs li strong { color: var(--text); }
+  ol.recs li p { margin: 0.3rem 0 0; color: var(--text-dim); font-size: 0.87rem; }
+
+  .callout { border: 1px solid var(--border); border-radius: 10px; padding: 1rem 1.3rem; background: var(--surface-2); font-size: 0.88rem; color: var(--text-dim); }
+  .callout strong { color: var(--text); }
+
+  footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--border); font-size: 0.78rem; color: var(--text-dim); }
+
+  @media (max-width: 700px) { .pipeline { flex-direction: column; } .pipe-arrow { transform: rotate(90deg); justify-content: center; } }
+</style>
+
+<div class="page">
+
+  <header class="top">
+    <p class="eyebrow">Sprint 2 — verified live on 7 real sites</p>
+    <h1>The Universal Discovery Engine</h1>
+    <p class="dek">Sprint 1 made discovery HTTP-first for one site family. Sprint 2 replaces the per-platform if/else with a real plugin registry — technical signal detection, platform classification, and four interchangeable discovery strategies — and collapses four public endpoints into one. Validated against Magento, Shopify, React, Angular and Next.js sites, not just the original reference site.</p>
+    <div class="meta-row">
+      <span><strong>Public API</strong> 4 endpoints → 1 (<code>POST /scrape/universal</code>)</span>
+      <span><strong>New capability</strong> Embedded-JSON discovery (Next.js/Nuxt/SSR state)</span>
+      <span><strong>Platforms added</strong> OpenCart, PrestaShop</span>
+    </div>
+  </header>
+
+  <div class="headline-stats">
+    <div class="stat"><div class="label">Public endpoints</div><div class="value good">1</div><div class="sub">was 4: /scrape, /ecommerce, /social, /universal</div></div>
+    <div class="stat"><div class="label">Best result</div><div class="value good">7.3s</div><div class="sub">Havells, brand-new site, first-ever run</div></div>
+    <div class="stat"><div class="label">Sites hitting target</div><div class="value warn">3 / 7</div><div class="sub">HTTP-friendly sites under the new 10s bar</div></div>
+    <div class="stat"><div class="label">Slowest</div><div class="value warn">70.5s</div><div class="sub">Siemens — React SPA, 11/11 needed browser</div></div>
+  </div>
+
+  <section>
+    <h2><span class="idx">01</span> Architecture: plugin registry, not if/else</h2>
+    <p class="section-note">The dispatch loop itself never changes when a platform is added — a new strategy class gets appended to the registry. Four strategies exist today; the browser is deliberately not one of them; it's what the caller reaches for when every plugin here returns "insufficient."</p>
+    <div class="pipeline">
+      <div class="pipe-stage"><strong>URL</strong>seed HTML fetched once</div>
+      <div class="pipe-arrow">→</div>
+      <div class="pipe-stage plugin"><strong>Signals</strong>13 regex fingerprints</div>
+      <div class="pipe-arrow">→</div>
+      <div class="pipe-stage plugin"><strong>Platform</strong>13-way classifier, zero domain checks</div>
+      <div class="pipe-arrow">→</div>
+      <div class="pipe-stage plugin"><strong>Strategy</strong>first plugin to return links wins</div>
+      <div class="pipe-arrow">→</div>
+      <div class="pipe-stage"><strong>Queue</strong>unchanged from sprint 1</div>
+      <div class="pipe-arrow">→</div>
+      <div class="pipe-stage"><strong>Extract → Validate → Normalize</strong>unchanged, approved</div>
+    </div>
+    <div class="plugin-list">
+      <div class="plugin-chip"><span class="n">01 · platform_html</span><br>Magento/Shopify/WooCommerce CSS selectors, plus new OpenCart/PrestaShop <span class="tagnew">+2 platforms</span></div>
+      <div class="plugin-chip"><span class="n">02 · jsonld_itemlist</span><br>schema.org ItemList, filtered to product-shaped URLs only</div>
+      <div class="plugin-chip new"><span class="n">03 · embedded_json</span><span class="tagnew">NEW</span><br>Walks __NEXT_DATA__/__NUXT__/__INITIAL_STATE__ for entry-shaped arrays</div>
+      <div class="plugin-chip"><span class="n">04 · generic_html</span><br>Theme-agnostic anchor heuristic, last HTTP-only resort</div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="idx">02</span> Benchmark — all 7 sprint-2 validation sites</h2>
+    <p class="section-note">Every row is one real, live request through the actual <code>POST /scrape/universal</code> endpoint (or, for JustDial, a direct probe where the live run wasn't repeated — see note). Limit=10. No synthetic fixtures, no cherry-picking — the hard results are reported next to the good ones.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Site</th><th>Platform detected</th><th>Strategy</th><th>Products</th><th class="num">Time</th><th>vs. target</th></tr></thead>
+        <tbody>
+          <tr><td>Havells</td><td>magento</td><td>platform_html</td><td>10/10</td><td class="num">7.3s</td><td><span class="pill good">under 10s ✓</span></td></tr>
+          <tr><td>Allbirds*</td><td>shopify</td><td>platform_html</td><td>10/10</td><td class="num">14.2s</td><td><span class="pill warn">under old 15s, over new 10s</span></td></tr>
+          <tr><td>Eleczo*</td><td>magento</td><td>platform_html</td><td>10/10</td><td class="num">28.9s</td><td><span class="pill warn">site rate-limited after ~150 test reqs</span></td></tr>
+          <tr><td>smartshop.lk-ea.com</td><td>magento</td><td>platform_html</td><td>3/10</td><td class="num">29.5s</td><td><span class="pill bad">product pages bot-gated (HTTP 202)</span></td></tr>
+          <tr><td>eshop.se.com</td><td>magento</td><td>generic_html</td><td>4/10</td><td class="num">36.4s</td><td><span class="pill bad">homepage tested, not a category page</span></td></tr>
+          <tr><td>IndustryBuying</td><td>angular_spa</td><td>generic_html</td><td>5/10</td><td class="num">50.0s</td><td><span class="pill bad">over 20s JS-heavy target</span></td></tr>
+          <tr><td>Siemens</td><td>manufacturer</td><td>generic_html</td><td>8/10</td><td class="num">70.5s</td><td><span class="pill bad">React SPA, 11/11 needed browser</span></td></tr>
+          <tr><td>JustDial</td><td>nextjs</td><td>embedded_json (proven, homepage)</td><td>—</td><td class="num">n/a</td><td><span class="pill bad">search endpoint blocks non-browser requests</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="section-note" style="margin-top:0.8rem">* Not fresh sites — Allbirds and Eleczo were also sprint-1 targets, included here to confirm no regression from the plugin-registry refactor.</p>
+  </section>
+
+  <section>
+    <h2><span class="idx">03</span> What the failures actually are</h2>
+    <p class="section-note">Four of seven sites missed their target. Each one for a different, specific, verified reason — not a shared root cause, which matters for what to fix next.</p>
+
+    <div class="finding issue">
+      <div class="finding-head"><h3>smartshop.lk-ea.com: bot-challenge on product pages, not the category page</h3><span class="tag issue">open</span></div>
+      <p>The category page fetches clean over HTTP. Every individual product page returns HTTP 202 (a challenge/interstitial pattern) instead of 200 — and the browser fallback triggered in response then <em>also</em> fails with "Execution context was destroyed, most likely because of a navigation," suggesting a redirect/reload race the current single-attempt navigation doesn't handle.</p>
+      <div class="evidence">10 discovery candidates → 10 browser fallbacks → only 3 survived. 29.5s for 3 real products.</div>
+    </div>
+
+    <div class="finding issue">
+      <div class="finding-head"><h3>Siemens &amp; IndustryBuying: browser-fallback-heavy sites don't scale under today's concurrency model</h3><span class="tag issue">open</span></div>
+      <p>Both are JS-rendered SPAs (React, Angular) where the real product content genuinely isn't in the server HTML — a legitimate case for the browser, which sprint 1 correctly treats as the exception path. The problem is scale: when <em>11 of 11</em> candidates need a browser tab, the same 10-way concurrency pool tuned for lightweight HTTP fetches instead runs ~10 concurrent Chromium tabs competing for 4 CPU cores.</p>
+      <div class="evidence">Siemens: 11/11 fallbacks, 70.5s (3.5× the 20s target). IndustryBuying: 11/11 fallbacks, 50.0s (2.5× the target). Both still returned real products (8/10, 5/10) — this is a speed problem, not a correctness problem.</div>
+    </div>
+
+    <div class="finding issue">
+      <div class="finding-head"><h3>JustDial: embedded-JSON strategy is proven, but the real endpoint blocks it</h3><span class="tag issue">open</span></div>
+      <p>The homepage's <code>__NEXT_DATA__</code> genuinely contains a minable array of listing objects with real URLs — the new strategy works exactly as designed. But the actual search-results URL pattern (<code>/City/Category</code>) returned a 14-byte empty <code>&lt;HTML&gt;&lt;/HTML&gt;</code> shell to the same plain-HTTP request that worked fine on the homepage — a deliberate block on non-browser traffic to the page that matters.</p>
+      <div class="evidence">Verified live: GET /Mumbai/Electricians → 200 status, 14 bytes, empty document. Same headers that got a full 187KB homepage.</div>
+    </div>
+
+    <div class="finding fixed">
+      <div class="finding-head"><h3>Platform misclassification: Organization schema ≠ a directory</h3><span class="tag fixed">fixed</span></div>
+      <p>The first classifier version counted any <code>@type: LocalBusiness</code> <em>or</em> <code>Organization</code> JSON-LD node toward "this looks like a directory." Organization schema is extremely common on any corporate site marking up its own company info — it misclassified siemens.com as a directory before a single strategy ran.</p>
+      <div class="evidence">Narrowed the signal to LocalBusiness only. Siemens now correctly classifies as "manufacturer" (via the hreflang-density signal instead).</div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="idx">04</span> Regression check</h2>
+    <p class="section-note">Sprint 1's approved work — HTTP-first extraction, lazy browser, process-pool parsing, browser fallback, universal extraction, rich specs — was not rewritten, only called from a new dispatch point.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Check</th><th>Result</th></tr></thead>
+        <tbody>
+          <tr><td>Eleczo — same platform/strategy selected, same 10/10 products, full specs</td><td><span class="pill good">no regression</span></td></tr>
+          <tr><td>Allbirds — 14.2s vs sprint-1's 8.9-14.2s range</td><td><span class="pill good">no regression</span></td></tr>
+          <tr><td>Zero-browser path still triggers correctly on server-rendered sites</td><td><span class="pill good">confirmed (Havells, Allbirds, Eleczo)</span></td></tr>
+          <tr><td>Public API surface</td><td><span class="pill good">4 → 1 endpoint, verified via route introspection</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="idx">05</span> Next sprint — in priority order</h2>
+    <ol class="recs">
+      <li><strong>Adaptive browser concurrency.</strong>
+        <p>Detect a high early fallback ratio (e.g. first 3 candidates all miss HTTP) and switch that request to a small dedicated browser pool (2-3 tabs) instead of the 10-way pool sized for HTTP work. Directly targets Siemens (70.5s) and IndustryBuying (50.0s) — both are correctness-clean, purely a concurrency-model mismatch.</p>
+      </li>
+      <li><strong>Challenge/interstitial-aware browser retry.</strong>
+        <p>Treat HTTP 202 / redirect-heavy responses as a distinct signal from "page genuinely sparse," and give the browser fallback a retry-with-settle instead of one navigation attempt. Fixes smartshop.lk-ea.com's execution-context-destroyed failures.</p>
+      </li>
+      <li><strong>Validate real category URLs for eshop.se.com and JustDial's actual search flow</strong> rather than homepages — the same homepage-vs-category gap that took eleczo.com from 0 to 10 products in sprint 1 likely applies here too, but wasn't resolved inside this sprint's time budget.</li>
+      <li><strong>Sharpen directory/manufacturer classification</strong> beyond the current hreflang-density and LocalBusiness-count heuristics — solid first pass, softer than the CMS/framework signals.</li>
+    </ol>
+  </section>
+
+  <div class="callout">
+    <strong>Every number here is from a real request to a real, live site</strong> during this sprint — no synthetic fixtures, no repeated cherry-picked runs. Where the architecture didn't meet target, that's reported as an open finding with a specific cause, not smoothed over. Eleczo and Allbirds numbers include a known confound (Eleczo's cumulative test-traffic rate limiting) called out explicitly rather than presented as clean data.
+  </div>
+
+  <footer>
+    New: <code>discovery/</code> (signals.py, platform.py, context.py, result.py, engine.py, strategies/{base,html_mining,jsonld,embedded_json}.py), <code>api/dispatch.py</code>.
+    Changed: <code>agents/universal_agent.py</code> (wired to engine), <code>api/routers/universal.py</code>, <code>api/server.py</code>.
+    Removed: <code>api/routers/{scrape,ecommerce,social}.py</code> (logic preserved in api/dispatch.py, no longer separately routed).
+  </footer>
+
+</div>

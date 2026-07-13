@@ -1,0 +1,44 @@
+INFO:     Started server process [41792]
+INFO:     Waiting for application startup.
+2026-07-13 15:43:36 | INFO    | scraper-api | [STARTUP] Parse process pool warmed
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:60996 - "GET /health HTTP/1.1" 200 OK
+2026-07-13 15:44:00 | INFO    | universal-api | [SCRAPE] Request received for: https://www.siemens.com/en-gb/products/low-voltage/ (limit=10)
+2026-07-13 15:44:01 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-gb/products/low-voltage/ "HTTP/2 200 OK"
+2026-07-13 15:44:01 | INFO    | b2b-agent | [UNIVERSAL-HTTP] platform=manufacturer strategy=generic_html found 11 links on seed page (no browser opened)
+2026-07-13 15:44:01 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-gb/products/low-voltage/#4KMhLLFYPwCzfct0ar61vC "HTTP/2 200 OK"
+2026-07-13 15:44:01 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.siemens.com/en-gb/products/low-voltage/#4KMhLLFYPwCzfct0ar61vC (reason=insufficient_core_fields)
+2026-07-13 15:44:04 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-us/products/low-voltage/ "HTTP/2 200 OK"
+2026-07-13 15:44:04 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-gb/products/ "HTTP/2 200 OK"
+2026-07-13 15:44:04 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-gb/products/low-voltage/sem3-branch-circuit-meters-accessories/ "HTTP/2 200 OK"
+2026-07-13 15:44:04 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-gb/products/low-voltage/?p=2 "HTTP/2 200 OK"
+2026-07-13 15:44:04 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-gb/products/sem3t-thermal-monitoring/ "HTTP/2 200 OK"
+2026-07-13 15:44:04 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.siemens.com/en-gb/products/ (reason=insufficient_core_fields)
+2026-07-13 15:44:04 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-gb/products/low-voltage/electrical-power-monitoring-system-software/ "HTTP/2 200 OK"
+2026-07-13 15:44:05 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-gb/products/low-voltage/digital-solutions-and-services/ "HTTP/2 200 OK"
+2026-07-13 15:44:05 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.siemens.com/en-gb/products/low-voltage/sem3-branch-circuit-meters-accessories/ (reason=insufficient_core_fields)
+2026-07-13 15:44:05 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.siemens.com/en-gb/products/sem3t-thermal-monitoring/ (reason=insufficient_core_fields)
+2026-07-13 15:44:05 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.siemens.com/en-us/products/low-voltage/ (reason=insufficient_core_fields)
+2026-07-13 15:44:05 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.siemens.com/en-gb/products/low-voltage/electrical-power-monitoring-system-software/ (reason=insufficient_core_fields)
+2026-07-13 15:44:05 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.siemens.com/en-gb/products/low-voltage/digital-solutions-and-services/ (reason=insufficient_core_fields)
+2026-07-13 15:44:05 | INFO    | b2b-agent | [UNIVERSAL] Discovered 11 candidate links (limit=10, http_first=True). Draining extraction queue...
+2026-07-13 15:44:05 | INFO    | httpx | HTTP Request: GET https://siemens.com/en-us/products/low-voltage/power-quality-meters-accessories "HTTP/2 301 Moved Permanently"
+2026-07-13 15:44:05 | INFO    | httpx | HTTP Request: GET https://siemens.com/en-us/products/low-voltage/bimpower "HTTP/2 301 Moved Permanently"
+2026-07-13 15:44:05 | INFO    | httpx | HTTP Request: GET https://siemens.com/en-us/products/low-voltage/complex-electrical-solutions "HTTP/2 301 Moved Permanently"
+2026-07-13 15:44:07 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-us/products/low-voltage/power-quality-meters-accessories "HTTP/2 302 Found"
+2026-07-13 15:44:07 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-us/products/low-voltage/complex-electrical-solutions "HTTP/2 302 Found"
+2026-07-13 15:44:07 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-us/products/low-voltage/bimpower "HTTP/2 302 Found"
+2026-07-13 15:44:07 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-us/products/low-voltage/power-quality-meters-accessories/ "HTTP/2 200 OK"
+2026-07-13 15:44:07 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-us/products/low-voltage/bimpower/ "HTTP/2 200 OK"
+2026-07-13 15:44:07 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://siemens.com/en-us/products/low-voltage/power-quality-meters-accessories (reason=insufficient_core_fields)
+2026-07-13 15:44:07 | INFO    | httpx | HTTP Request: GET https://www.siemens.com/en-us/products/low-voltage/complex-electrical-solutions/ "HTTP/2 200 OK"
+2026-07-13 15:44:08 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://siemens.com/en-us/products/low-voltage/complex-electrical-solutions (reason=insufficient_core_fields)
+2026-07-13 15:44:08 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://siemens.com/en-us/products/low-voltage/bimpower (reason=insufficient_core_fields)
+2026-07-13 15:44:25 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://www.siemens.com/en-gb/products/low-voltage/#4KMhLLFYPwCzfct0ar61vC score=-1 signals=['repeated_cards:28']
+2026-07-13 15:44:25 | INFO    | b2b-agent | [UNIVERSAL-HTTP] Playwright fallback for https://www.siemens.com/en-us/products/low-voltage/solarready-meter-combo-safety-recall/ (reason=learned_always_needs_browser)
+2026-07-13 15:44:27 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://www.siemens.com/en-gb/products/ score=0 signals=['filter_sidebar']
+2026-07-13 15:44:36 | INFO    | b2b-agent | [UNIVERSAL-VALIDITY] Rejected https://www.siemens.com/en-us/products/low-voltage/ score=-1 signals=['repeated_cards:28']
+2026-07-13 15:45:10 | INFO    | universal-api | [SCRAPE] Done in 70.42s for https://www.siemens.com/en-gb/products/low-voltage/ (8 items, platform=b2b, site_type=generic_listing)
+2026-07-13 15:45:10 | INFO    | metrics | [METRICS] https://www.siemens.com/en-gb/products/low-voltage/ {'request_total_ms': 70422.0, 'seed_fetch_ms': 1064.2, 'http_fetch_ms': 39542.4, 'parse_ms': 1499.3, 'discovery_ms': 4982.8, 'browser_launch_ms': 5394.7, 'time_to_first_result_ms': 26296.1, 'time_to_last_result_ms': 58414.6, 'detail_phase_ms': 58415.0, 'browser_concurrency_limit': 3, 'http_attempts': 12, 'http_successes': 12, 'http_discovery_used': 1, 'discovery_strategy:generic_html': 1, 'queued_count': 11, 'browser_fallbacks': 11, 'browser_fallback_reason:insufficient_core_fields': 10, 'discovered_count': 11, 'browser_launches': 1, 'contexts_created': 1, 'pages_created': 3, 'browser_navigations': 11, 'invalid_page_count': 3, 'category_pages_rejected': 3, 'http_detail_skipped_learned': 1, 'browser_fallback_reason:learned_always_needs_browser': 1, 'pages_acquired_from_pool': 8, 'extracted_count': 8, 'valid_count': 8, 'images_found': 17, 'pdfs_found': 3, 'products_per_sec': 0.11, 'success_rate_pct': 72.7, 'system': {'cpu_percent': 97.3, 'cpu_count': 4, 'ram_available_mb': 2734.8, 'ram_percent_used': 83.2}}
+INFO:     127.0.0.1:57818 - "POST /scrape/universal HTTP/1.1" 200 OK
